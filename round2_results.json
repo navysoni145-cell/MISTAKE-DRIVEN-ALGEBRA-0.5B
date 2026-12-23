@@ -1,0 +1,326 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "total_runtime_seconds": 491.9,
+  "round2_training": {
+    "lr": 0.00015,
+    "foundation_lessons": 4,
+    "foundation_losses": [
+      1.8889,
+      1.8794
+    ],
+    "practice_questions": 12,
+    "practice_correct": 6,
+    "own_mistake_dataset_size": 6,
+    "time_seconds": 247.2,
+    "trials": [
+      {
+        "trial": 1,
+        "tier": 1,
+        "equation": "2x - 1 = -17",
+        "expected": -8,
+        "predicted": -8,
+        "correct": true,
+        "had_reminder": false,
+        "feedback": "Correct! Keep writing clear steps and checking signs.",
+        "loss": 0.8565
+      },
+      {
+        "trial": 2,
+        "tier": 1,
+        "equation": "4x + 10 = -6",
+        "expected": -4,
+        "predicted": -4,
+        "correct": true,
+        "had_reminder": false,
+        "feedback": "Correct! Keep writing clear steps and checking signs.",
+        "loss": 0.8601
+      },
+      {
+        "trial": 3,
+        "tier": 2,
+        "equation": "7x + 8 = -5x - 4",
+        "expected": -1,
+        "predicted": 0,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Calculation mistake: you got x = 0, correct is x = -1. Rule to remember: Carefully add/subtract the integer coefficients of x (e.g. -6 - 2 = -8, NOT -7).",
+        "loss": 0.8996
+      },
+      {
+        "trial": 4,
+        "tier": 2,
+        "equation": "8x + 16 = 5x + 43",
+        "expected": 9,
+        "predicted": 9,
+        "correct": true,
+        "had_reminder": true,
+        "feedback": "Correct! Keep writing clear steps and checking signs.",
+        "loss": 0.8648
+      },
+      {
+        "trial": 5,
+        "tier": 3,
+        "equation": "-5(2x + 7) = -145",
+        "expected": 11,
+        "predicted": 11,
+        "correct": true,
+        "had_reminder": false,
+        "feedback": "Correct! Keep writing clear steps and checking signs.",
+        "loss": 0.6704
+      },
+      {
+        "trial": 6,
+        "tier": 3,
+        "equation": "-5(-4x + 2) = -50",
+        "expected": -2,
+        "predicted": -3,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Calculation mistake: you got x = -3, correct is x = -2. Rule to remember: When multiplying outside the bracket, multiply the sign too: negative \u00d7 negative = POSITIVE.",
+        "loss": 0.7417
+      },
+      {
+        "trial": 7,
+        "tier": 3,
+        "equation": "-4(-1x - 5) = 16",
+        "expected": -1,
+        "predicted": -2,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Calculation mistake: you got x = -2, correct is x = -1. Rule to remember: When multiplying outside the bracket, multiply the sign too: negative \u00d7 negative = POSITIVE.",
+        "loss": 0.7435
+      },
+      {
+        "trial": 8,
+        "tier": 3,
+        "equation": "5(1x - 7) = -15",
+        "expected": 4,
+        "predicted": -10,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Calculation mistake: you got x = -10, correct is x = 4. Rule to remember: When multiplying outside the bracket, multiply the sign too: negative \u00d7 negative = POSITIVE.",
+        "loss": 0.7537
+      },
+      {
+        "trial": 9,
+        "tier": 4,
+        "equation": "2(3x + 7) - 3 = -2x + 43",
+        "expected": 4,
+        "predicted": 2,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Calculation mistake: you got x = 2, correct is x = 4. Rule to remember: Never skip steps: distribute first, combine constants, combine x coefficients carefully, divide, and check.",
+        "loss": 0.687
+      },
+      {
+        "trial": 10,
+        "tier": 4,
+        "equation": "-3(1x - 1) + 11 = 3x - 4",
+        "expected": 3,
+        "predicted": 3,
+        "correct": true,
+        "had_reminder": true,
+        "feedback": "Correct! Keep writing clear steps and checking signs.",
+        "loss": 0.7318
+      },
+      {
+        "trial": 11,
+        "tier": 4,
+        "equation": "3(3x - 7) - 7 = -3x + 20",
+        "expected": 4,
+        "predicted": 4,
+        "correct": true,
+        "had_reminder": false,
+        "feedback": "Correct! Keep writing clear steps and checking signs.",
+        "loss": 0.564
+      },
+      {
+        "trial": 12,
+        "tier": 4,
+        "equation": "4(1x + 2) + 12 = 1x + 26",
+        "expected": 2,
+        "predicted": 5,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Calculation mistake: you got x = 5, correct is x = 2. Rule to remember: Never skip steps: distribute first, combine constants, combine x coefficients carefully, divide, and check.",
+        "loss": 0.6585
+      }
+    ]
+  },
+  "evaluation_5_new_questions": {
+    "baseline": {
+      "label": "Baseline",
+      "correct": 3,
+      "total": 5,
+      "accuracy": 0.6,
+      "items": [
+        {
+          "index": 1,
+          "tier": 1,
+          "equation": "8x - 13 = 35",
+          "expected": 6,
+          "predicted": 6,
+          "correct": true,
+          "seconds": 21.91,
+          "raw_output": "To solve the equation \\(8x - 13 = 35\\):\n\n1. Add 13 to both sides of the equation:\n   \\[\n   8x - 13 + 13 = 35 + 13\n   \\]\n   Simplifying this gives:\n   \\[\n   8x = 48\n   \\]\n\n2. Divide both sides by 8:\n   \\[\n   \\frac{8x}{8} = \\frac{48}{8}\n   \\]\n   Simplifying this gives:\n   \\[\n   x = 6\n   \\]\n\nThe solution is \\(x = 6\\).\n\nVerification:\nSubstitute \\(x = 6\\) back into the original equation:\n\\[\n8(6) - 13 = 48 - 13 = 35\n\\]\nThis confirms that our solution is correct.\n\nAnswer: \\(6\\)"
+        },
+        {
+          "index": 2,
+          "tier": 2,
+          "equation": "11x - 9 = 6x + 26",
+          "expected": 7,
+          "predicted": 4,
+          "correct": false,
+          "seconds": 18.55,
+          "raw_output": "To solve this equation, we'll follow these steps:\n\n1. **Isolate terms with 'x' on one side and constants on the other**:\n   \\[\n   11x - 9 = 6x + 26\n   \\]\n   Subtract \\(6x\\) from both sides to move all \\(x\\)-terms to the left:\n   \\[\n   11x - 6x - 9 = 26\n   \\]\n\n2. **Combine like terms**:\n   \\[\n   5x - 9 = 26\n   \\]\n\n3. **Add 9 to both sides** to isolate the term with \\(x\\):\n   \\[\n   5x - 9 + 9 = 26 + 9\n   \\]\n   Simplifying gives us:\n   \\[\n   5x = 35\n   \\]\n\n4. **Divide by the coefficient of \\(x\\"
+        },
+        {
+          "index": 3,
+          "tier": 3,
+          "equation": "-3(4x - 5) = 51",
+          "expected": -3,
+          "predicted": -12,
+          "correct": false,
+          "seconds": 18.17,
+          "raw_output": "To solve the equation \\(-3(4x - 5) = 51\\):\n\n1. Distribute the \\(-3\\) across the parentheses:\n   \\[\n   -3 \\cdot 4x + (-3) \\cdot (-5) = 51\n   \\]\n   This simplifies to:\n   \\[\n   -12x + 15 = 51\n   \\]\n\n2. Subtract 15 from both sides to isolate the term with \\(x\\):\n   \\[\n   -12x + 15 - 15 = 51 - 15\n   \\]\n   Simplifying this gives:\n   \\[\n   -12x = 36\n   \\]\n\n3. Divide both sides by \\(-12\\) to solve for \\(x\\):\n   \\[\n   x = \\frac{36}{-12}\n   \\]\n   Simplifying this gives:\n   \\"
+        },
+        {
+          "index": 4,
+          "tier": 4,
+          "equation": "4(2x - 5) + 7 = 3x + 12",
+          "expected": 5,
+          "predicted": 5,
+          "correct": true,
+          "seconds": 18.17,
+          "raw_output": "To solve this equation step by step:\n\n1. Distribute the 4 on the left side:\n   \\[\n   8x - 20 + 7 = 3x + 12\n   \\]\n\n2. Combine like terms on the left side:\n   \\[\n   8x - 13 = 3x + 12\n   \\]\n\n3. Subtract \\(3x\\) from both sides to get all \\(x\\)-terms on one side:\n   \\[\n   8x - 3x - 13 = 12\n   \\]\n   Simplifying gives:\n   \\[\n   5x - 13 = 12\n   \\]\n\n4. Add 13 to both sides to isolate the term with \\(x\\):\n   \\[\n   5x = 25\n   \\]\n\n5. Divide both sides by 5 to solve for \\(x\\):\n   \\["
+        },
+        {
+          "index": 5,
+          "tier": 4,
+          "equation": "-3(2x + 5) + 11 = 2x - 28",
+          "expected": 3,
+          "predicted": 3,
+          "correct": true,
+          "seconds": 18.39,
+          "raw_output": "To solve this equation step by step:\n\n1. Distribute the -3 on the left side:\n   \\[\n   -6x - 15 + 11 = 2x - 28\n   \\]\n\n2. Combine like terms on the left side:\n   \\[\n   -6x - 4 = 2x - 28\n   \\]\n\n3. Add \\(6x\\) to both sides to get all \\(x\\)-terms on one side:\n   \\[\n   -4 = 8x - 28\n   \\]\n\n4. Add 28 to both sides to isolate the term with \\(x\\):\n   \\[\n   24 = 8x\n   \\]\n\n5. Divide both sides by 8 to solve for \\(x\\):\n   \\[\n   x = \\frac{24}{8} = 3\n   \\]\n\nThe solution is \\(x = 3\\). To verify"
+        }
+      ]
+    },
+    "model2_round1": {
+      "label": "Model 2 (Round 1)",
+      "correct": 4,
+      "total": 5,
+      "accuracy": 0.8,
+      "items": [
+        {
+          "index": 1,
+          "tier": 1,
+          "equation": "8x - 13 = 35",
+          "expected": 6,
+          "predicted": 6,
+          "correct": true,
+          "seconds": 11.88,
+          "raw_output": "To solve this equation step-by-step:\n1. Add 13 to both sides: \\( 8x - 13 + 13 = 35 + 13 \\) => \\( 8x = 48 \\).\n2. Divide by 8: \\( \\frac{8x}{8} = \\frac{48}{8} \\) => \\( x = 6 \\).\nVerification: Check if \\( 8(6) - 13 = 35 \\): \\( 48 - 13 = 35 \\) is true.\nANSWER: 6"
+        },
+        {
+          "index": 2,
+          "tier": 2,
+          "equation": "11x - 9 = 6x + 26",
+          "expected": 7,
+          "predicted": 7,
+          "correct": true,
+          "seconds": 14.13,
+          "raw_output": "To solve this equation step-by-step:\n1. Move all terms with 'x' to one side and constants to the other.\n   11x - 6x = 26 + 9.\n2. Simplify both sides.\n   5x = 35.\n3. Divide by 5 on both sides.\n   x = 7.\n4. Check: Substitute x = 7 back into original equation.\n   Left side: 11*7 - 9 = 77 - 9 = 68.\n   Right side: 6*7 + 26 = 42 + 26 = 68.\n   Both sides match, so our solution is correct.\nANSWER: 7"
+        },
+        {
+          "index": 3,
+          "tier": 3,
+          "equation": "-3(4x - 5) = 51",
+          "expected": -3,
+          "predicted": -3,
+          "correct": true,
+          "seconds": 14.54,
+          "raw_output": "To solve this equation step-by-step:\n1. Distribute the -3 to both terms inside the parentheses.\n   -3*4x + (-3)*(-5) = 51\n2. Simplify each term.\n   -12x + 15 = 51\n3. Subtract 15 from both sides to isolate the term with x on one side.\n   -12x = 36\n4. Divide by -12 to find the value of x.\n   x = -3.\nVerification: Plug x back into the original equation and check if it holds true.\n-3*(4*(-3) - 5) = -3*(-12) = 36 = 51.\nANSWER: -3"
+        },
+        {
+          "index": 4,
+          "tier": 4,
+          "equation": "4(2x - 5) + 7 = 3x + 12",
+          "expected": 5,
+          "predicted": 5,
+          "correct": true,
+          "seconds": 16.85,
+          "raw_output": "Let's solve this step by step:\nStep 1: Distribute the 4 on the left side.\n4*(2x) + 4*(-5) + 7 = 3x + 12\n8x - 20 + 7 = 3x + 12\nStep 2: Combine like terms on the left side.\n8x - 13 = 3x + 12\nStep 3: Move all x terms to one side and constant terms to the other side. Subtract 3x from both sides.\n8x - 3x - 13 = 12\n5x - 13 = 12\nStep 4: Add 13 to both sides.\n5x = 25\nStep 5: Divide both sides by 5.\nx = 5\nANSWER: 5"
+        },
+        {
+          "index": 5,
+          "tier": 4,
+          "equation": "-3(2x + 5) + 11 = 2x - 28",
+          "expected": 3,
+          "predicted": 2,
+          "correct": false,
+          "seconds": 18.33,
+          "raw_output": "Let's solve this step by step:\nStep 1: Distribute the -3 to both terms inside parentheses.\n-3*(2x) + (-3)*5 + 11 = 2x - 28\n=> -6x - 15 + 11 = 2x - 28\n=> -6x - 4 = 2x - 28\nStep 2: Move all x terms to one side and constants to the other side. Let's move -6x to the left side by adding 6x to both sides.\n-6x + 6x - 4 = 2x - 28 + 6x\n=> -4 = 8x - 28\nStep 3: Add 28 to both sides to isolate the term with x on the right side.\n-4 + 28 = 8x - 28 + 28\n=> 2"
+        }
+      ]
+    },
+    "model2_round2": {
+      "label": "Model 2 (Round 2)",
+      "correct": 4,
+      "total": 5,
+      "accuracy": 0.8,
+      "items": [
+        {
+          "index": 1,
+          "tier": 1,
+          "equation": "8x - 13 = 35",
+          "expected": 6,
+          "predicted": 6,
+          "correct": true,
+          "seconds": 7.69,
+          "raw_output": "To solve this equation step-by-step:\n1. Add 13 to both sides: 8x = 48.\n2. Divide by 8: x = 6.\nVerification: Check if 6 satisfies the original equation: 8(6) - 13 = 36 - 13 = 23 = 35.\nANSWER: 6"
+        },
+        {
+          "index": 2,
+          "tier": 2,
+          "equation": "11x - 9 = 6x + 26",
+          "expected": 7,
+          "predicted": 7,
+          "correct": true,
+          "seconds": 14.55,
+          "raw_output": "To solve this equation step-by-step:\n1. Move all terms with 'x' to one side and constants to the other.\n   11x - 6x = 26 + 9.\n2. Simplify both sides.\n   5x = 35.\n3. Divide by 5 on both sides.\n   x = 7.\n4. Check: Substitute x = 7 back into original equation.\n   Left side: 11*7 - 9 = 77 - 9 = 68.\n   Right side: 6*7 + 26 = 42 + 26 = 68.\n   Both sides match, so x = 7 is correct.\nANSWER: 7"
+        },
+        {
+          "index": 3,
+          "tier": 3,
+          "equation": "-3(4x - 5) = 51",
+          "expected": -3,
+          "predicted": -3,
+          "correct": true,
+          "seconds": 14.22,
+          "raw_output": "To solve this equation step-by-step:\n1. Distribute the -3 to both terms inside the parentheses.\n   -3*(4x) + (-3)*(-5) = 51\n2. Simplify each term.\n   -12x + 15 = 51\n3. Move all terms with 'x' to one side and constants to the other.\n   -12x = 51 - 15\n4. Perform the subtraction on the right side.\n   -12x = 36\n5. Divide both sides by -12 to isolate x.\n   x = 36 / (-12)\n6. Simplify.\n   x = -3.\nANSWER: -3"
+        },
+        {
+          "index": 4,
+          "tier": 4,
+          "equation": "4(2x - 5) + 7 = 3x + 12",
+          "expected": 5,
+          "predicted": 5,
+          "correct": true,
+          "seconds": 15.82,
+          "raw_output": "Let's solve this step by step:\nStep 1: Distribute the 4 on the left side.\n4*(2x) - 4*5 + 7 = 3x + 12\n8x - 20 + 7 = 3x + 12\nStep 2: Combine like terms on the left side.\n8x - 13 = 3x + 12\nStep 3: Move all x terms to one side and constant terms to the other. Let's move 3x to the right side.\n8x - 3x = 12 + 13\n5x = 25\nStep 4: Divide both sides by 5.\nx = 25 / 5\nx = 5\nANSWER: 5"
+        },
+        {
+          "index": 5,
+          "tier": 4,
+          "equation": "-3(2x + 5) + 11 = 2x - 28",
+          "expected": 3,
+          "predicted": 24,
+          "correct": false,
+          "seconds": 18.5,
+          "raw_output": "Let's solve this step by step:\nStep 1: Distribute the -3 to both terms inside parentheses.\n-3*(2x) + (-3)*5 + 11 = 2x - 28\n-6x - 15 + 11 = 2x - 28\nStep 2: Combine like terms on the left side of the equation.\n-6x - 4 = 2x - 28\nStep 3: Move all x terms to one side and constant terms to the other side. Let's move -6x to the right side by adding 6x to both sides.\n-4 = 2x + 6x - 28\n-4 = 8x - 28\nStep 4: Add 28 to both sides to isolate the term with x.\n-4 + 28 = 8x - 28 + 28\n24"
+        }
+      ]
+    }
+  }
+}

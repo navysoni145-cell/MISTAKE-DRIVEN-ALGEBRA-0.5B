@@ -1,0 +1,873 @@
+{
+  "model1_100qa": [
+    {
+      "tier": 1,
+      "equation": "-3x + 14 = -4",
+      "answer": 6,
+      "steps": "Step 1: Move the constant 14 to the other side: -3x = -4 - 14 = -18.\nStep 2: Divide both sides by -3: x = -18 / -3 = 6.\nCheck: -3*(6) + (14) = -4 = -4. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "9x + 14 = -5x + 28",
+      "answer": 1,
+      "steps": "Step 1: Move -5x to the left side: (9 - -5)x + 14 = 28 -> 14x + 14 = 28.\nStep 2: Move 14 to the right side: 14x = 28 - (14) = 14.\nStep 3: Divide by 14: x = 14 / 14 = 1.\nCheck: LHS = 23, RHS = 23. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "6(-1x + 2) = 30",
+      "answer": -3,
+      "steps": "Step 1: Distribute 6 to BOTH terms inside parentheses: -6x + 12 = 30.\nStep 2: Subtract 12 from both sides: -6x = 30 - (12) = 18.\nStep 3: Divide by -6: x = 18 / -6 = -3.\nCheck: 6*(-1*(-3) + (2)) = 30. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-2(3x + 1) - 10 = -1x - 47",
+      "answer": 7,
+      "steps": "Step 1: Distribute -2: -6x - 2 - 10 = -1x - 47.\nStep 2: Combine constants on left: -6x - 12 = -1x - 47.\nStep 3: Move -1x left and -12 right: -5x = -47 - (-12) = -35.\nStep 4: Divide by -5: x = -35 / -5 = 7.\nCheck: LHS = -54, RHS = -54. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "-4x - 15 = 9",
+      "answer": -6,
+      "steps": "Step 1: Move the constant -15 to the other side: -4x = 9 + 15 = 24.\nStep 2: Divide both sides by -4: x = 24 / -4 = -6.\nCheck: -4*(-6) + (-15) = 9 = 9. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "7x + 12 = -2x + 48",
+      "answer": 4,
+      "steps": "Step 1: Move -2x to the left side: (7 - -2)x + 12 = 48 -> 9x + 12 = 48.\nStep 2: Move 12 to the right side: 9x = 48 - (12) = 36.\nStep 3: Divide by 9: x = 36 / 9 = 4.\nCheck: LHS = 40, RHS = 40. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-3(3x + 6) = -27",
+      "answer": 1,
+      "steps": "Step 1: Distribute -3 to BOTH terms inside parentheses: -9x - 18 = -27.\nStep 2: Subtract -18 from both sides: -9x = -27 - (-18) = -9.\nStep 3: Divide by -9: x = -9 / -9 = 1.\nCheck: -3*(3*(1) + (6)) = -27. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-4(4x + 1) - 3 = -2x + 21",
+      "answer": -2,
+      "steps": "Step 1: Distribute -4: -16x - 4 - 3 = -2x + 21.\nStep 2: Combine constants on left: -16x - 7 = -2x + 21.\nStep 3: Move -2x left and -7 right: -14x = 21 - (-7) = 28.\nStep 4: Divide by -14: x = 28 / -14 = -2.\nCheck: LHS = 25, RHS = 25. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "4x - 3 = -39",
+      "answer": -9,
+      "steps": "Step 1: Move the constant -3 to the other side: 4x = -39 + 3 = -36.\nStep 2: Divide both sides by 4: x = -36 / 4 = -9.\nCheck: 4*(-9) + (-3) = -39 = -39. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "8x + 9 = -2x + 29",
+      "answer": 2,
+      "steps": "Step 1: Move -2x to the left side: (8 - -2)x + 9 = 29 -> 10x + 9 = 29.\nStep 2: Move 9 to the right side: 10x = 29 - (9) = 20.\nStep 3: Divide by 10: x = 20 / 10 = 2.\nCheck: LHS = 25, RHS = 25. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "3(3x - 8) = -87",
+      "answer": -7,
+      "steps": "Step 1: Distribute 3 to BOTH terms inside parentheses: 9x - 24 = -87.\nStep 2: Subtract -24 from both sides: 9x = -87 - (-24) = -63.\nStep 3: Divide by 9: x = -63 / 9 = -7.\nCheck: 3*(3*(-7) + (-8)) = -87. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-2(1x - 2) - 12 = 2x - 32",
+      "answer": 6,
+      "steps": "Step 1: Distribute -2: -2x + 4 - 12 = 2x - 32.\nStep 2: Combine constants on left: -2x - 8 = 2x - 32.\nStep 3: Move 2x left and -8 right: -4x = -32 - (-8) = -24.\nStep 4: Divide by -4: x = -24 / -4 = 6.\nCheck: LHS = -20, RHS = -20. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "5x - 20 = 30",
+      "answer": 10,
+      "steps": "Step 1: Move the constant -20 to the other side: 5x = 30 + 20 = 50.\nStep 2: Divide both sides by 5: x = 50 / 5 = 10.\nCheck: 5*(10) + (-20) = 30 = 30. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "4x + 9 = -5x - 9",
+      "answer": -2,
+      "steps": "Step 1: Move -5x to the left side: (4 - -5)x + 9 = -9 -> 9x + 9 = -9.\nStep 2: Move 9 to the right side: 9x = -9 - (9) = -18.\nStep 3: Divide by 9: x = -18 / 9 = -2.\nCheck: LHS = 1, RHS = 1. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-2(-3x - 4) = -16",
+      "answer": -4,
+      "steps": "Step 1: Distribute -2 to BOTH terms inside parentheses: 6x + 8 = -16.\nStep 2: Subtract 8 from both sides: 6x = -16 - (8) = -24.\nStep 3: Divide by 6: x = -24 / 6 = -4.\nCheck: -2*(-3*(-4) + (-4)) = -16. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "3(4x - 5) + 3 = 4x + 20",
+      "answer": 4,
+      "steps": "Step 1: Distribute 3: 12x - 15 + 3 = 4x + 20.\nStep 2: Combine constants on left: 12x - 12 = 4x + 20.\nStep 3: Move 4x left and -12 right: 8x = 20 - (-12) = 32.\nStep 4: Divide by 8: x = 32 / 8 = 4.\nCheck: LHS = 36, RHS = 36. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "-4x + 13 = 25",
+      "answer": -3,
+      "steps": "Step 1: Move the constant 13 to the other side: -4x = 25 - 13 = 12.\nStep 2: Divide both sides by -4: x = 12 / -4 = -3.\nCheck: -4*(-3) + (13) = 25 = 25. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "2x - 14 = -4x + 52",
+      "answer": 11,
+      "steps": "Step 1: Move -4x to the left side: (2 - -4)x - 14 = 52 -> 6x - 14 = 52.\nStep 2: Move -14 to the right side: 6x = 52 - (-14) = 66.\nStep 3: Divide by 6: x = 66 / 6 = 11.\nCheck: LHS = 8, RHS = 8. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "6(2x + 7) = -54",
+      "answer": -8,
+      "steps": "Step 1: Distribute 6 to BOTH terms inside parentheses: 12x + 42 = -54.\nStep 2: Subtract 42 from both sides: 12x = -54 - (42) = -96.\nStep 3: Divide by 12: x = -96 / 12 = -8.\nCheck: 6*(2*(-8) + (7)) = -54. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "5(2x + 4) - 7 = -2x - 47",
+      "answer": -5,
+      "steps": "Step 1: Distribute 5: 10x + 20 - 7 = -2x - 47.\nStep 2: Combine constants on left: 10x + 13 = -2x - 47.\nStep 3: Move -2x left and 13 right: 12x = -47 - (13) = -60.\nStep 4: Divide by 12: x = -60 / 12 = -5.\nCheck: LHS = -37, RHS = -37. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "8x - 12 = 76",
+      "answer": 11,
+      "steps": "Step 1: Move the constant -12 to the other side: 8x = 76 + 12 = 88.\nStep 2: Divide both sides by 8: x = 88 / 8 = 11.\nCheck: 8*(11) + (-12) = 76 = 76. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "4x + 3 = -1x - 37",
+      "answer": -8,
+      "steps": "Step 1: Move -1x to the left side: (4 - -1)x + 3 = -37 -> 5x + 3 = -37.\nStep 2: Move 3 to the right side: 5x = -37 - (3) = -40.\nStep 3: Divide by 5: x = -40 / 5 = -8.\nCheck: LHS = -29, RHS = -29. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-5(-4x + 4) = 40",
+      "answer": 3,
+      "steps": "Step 1: Distribute -5 to BOTH terms inside parentheses: 20x - 20 = 40.\nStep 2: Subtract -20 from both sides: 20x = 40 - (-20) = 60.\nStep 3: Divide by 20: x = 60 / 20 = 3.\nCheck: -5*(-4*(3) + (4)) = 40. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-5(2x - 3) + 9 = 1x - 42",
+      "answer": 6,
+      "steps": "Step 1: Distribute -5: -10x + 15 + 9 = 1x - 42.\nStep 2: Combine constants on left: -10x + 24 = 1x - 42.\nStep 3: Move 1x left and 24 right: -11x = -42 - (24) = -66.\nStep 4: Divide by -11: x = -66 / -11 = 6.\nCheck: LHS = -36, RHS = -36. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "2x - 11 = -31",
+      "answer": -10,
+      "steps": "Step 1: Move the constant -11 to the other side: 2x = -31 + 11 = -20.\nStep 2: Divide both sides by 2: x = -20 / 2 = -10.\nCheck: 2*(-10) + (-11) = -31 = -31. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "9x + 9 = -2x - 13",
+      "answer": -2,
+      "steps": "Step 1: Move -2x to the left side: (9 - -2)x + 9 = -13 -> 11x + 9 = -13.\nStep 2: Move 9 to the right side: 11x = -13 - (9) = -22.\nStep 3: Divide by 11: x = -22 / 11 = -2.\nCheck: LHS = -9, RHS = -9. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "5(2x - 1) = -65",
+      "answer": -6,
+      "steps": "Step 1: Distribute 5 to BOTH terms inside parentheses: 10x - 5 = -65.\nStep 2: Subtract -5 from both sides: 10x = -65 - (-5) = -60.\nStep 3: Divide by 10: x = -60 / 10 = -6.\nCheck: 5*(2*(-6) + (-1)) = -65. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "2(2x - 7) - 12 = 2x - 36",
+      "answer": -5,
+      "steps": "Step 1: Distribute 2: 4x - 14 - 12 = 2x - 36.\nStep 2: Combine constants on left: 4x - 26 = 2x - 36.\nStep 3: Move 2x left and -26 right: 2x = -36 - (-26) = -10.\nStep 4: Divide by 2: x = -10 / 2 = -5.\nCheck: LHS = -46, RHS = -46. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "8x + 16 = 136",
+      "answer": 15,
+      "steps": "Step 1: Move the constant 16 to the other side: 8x = 136 - 16 = 120.\nStep 2: Divide both sides by 8: x = 120 / 8 = 15.\nCheck: 8*(15) + (16) = 136 = 136. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "7x - 1 = -2x - 82",
+      "answer": -9,
+      "steps": "Step 1: Move -2x to the left side: (7 - -2)x - 1 = -82 -> 9x - 1 = -82.\nStep 2: Move -1 to the right side: 9x = -82 - (-1) = -81.\nStep 3: Divide by 9: x = -81 / 9 = -9.\nCheck: LHS = -64, RHS = -64. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-3(2x + 3) = -45",
+      "answer": 6,
+      "steps": "Step 1: Distribute -3 to BOTH terms inside parentheses: -6x - 9 = -45.\nStep 2: Subtract -9 from both sides: -6x = -45 - (-9) = -36.\nStep 3: Divide by -6: x = -36 / -6 = 6.\nCheck: -3*(2*(6) + (3)) = -45. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-3(3x - 2) + 9 = 1x + 95",
+      "answer": -8,
+      "steps": "Step 1: Distribute -3: -9x + 6 + 9 = 1x + 95.\nStep 2: Combine constants on left: -9x + 15 = 1x + 95.\nStep 3: Move 1x left and 15 right: -10x = 95 - (15) = 80.\nStep 4: Divide by -10: x = 80 / -10 = -8.\nCheck: LHS = 87, RHS = 87. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "6x + 20 = 20",
+      "answer": 0,
+      "steps": "Step 1: Move the constant 20 to the other side: 6x = 20 - 20 = 0.\nStep 2: Divide both sides by 6: x = 0 / 6 = 0.\nCheck: 6*(0) + (20) = 20 = 20. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "5x - 14 = 4x - 23",
+      "answer": -9,
+      "steps": "Step 1: Move 4x to the left side: (5 - 4)x - 14 = -23 -> 1x - 14 = -23.\nStep 2: Move -14 to the right side: 1x = -23 - (-14) = -9.\nStep 3: Divide by 1: x = -9 / 1 = -9.\nCheck: LHS = -59, RHS = -59. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-4(-3x - 4) = -20",
+      "answer": -3,
+      "steps": "Step 1: Distribute -4 to BOTH terms inside parentheses: 12x + 16 = -20.\nStep 2: Subtract 16 from both sides: 12x = -20 - (16) = -36.\nStep 3: Divide by 12: x = -36 / 12 = -3.\nCheck: -4*(-3*(-3) + (-4)) = -20. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-4(3x - 7) + 2 = -2x + 10",
+      "answer": 2,
+      "steps": "Step 1: Distribute -4: -12x + 28 + 2 = -2x + 10.\nStep 2: Combine constants on left: -12x + 30 = -2x + 10.\nStep 3: Move -2x left and 30 right: -10x = 10 - (30) = -20.\nStep 4: Divide by -10: x = -20 / -10 = 2.\nCheck: LHS = 6, RHS = 6. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "5x + 12 = 57",
+      "answer": 9,
+      "steps": "Step 1: Move the constant 12 to the other side: 5x = 57 - 12 = 45.\nStep 2: Divide both sides by 5: x = 45 / 5 = 9.\nCheck: 5*(9) + (12) = 57 = 57. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "5x + 11 = -3x + 99",
+      "answer": 11,
+      "steps": "Step 1: Move -3x to the left side: (5 - -3)x + 11 = 99 -> 8x + 11 = 99.\nStep 2: Move 11 to the right side: 8x = 99 - (11) = 88.\nStep 3: Divide by 8: x = 88 / 8 = 11.\nCheck: LHS = 66, RHS = 66. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "5(2x + 2) = 90",
+      "answer": 8,
+      "steps": "Step 1: Distribute 5 to BOTH terms inside parentheses: 10x + 10 = 90.\nStep 2: Subtract 10 from both sides: 10x = 90 - (10) = 80.\nStep 3: Divide by 10: x = 80 / 10 = 8.\nCheck: 5*(2*(8) + (2)) = 90. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "2(2x - 1) - 6 = 3x - 7",
+      "answer": 1,
+      "steps": "Step 1: Distribute 2: 4x - 2 - 6 = 3x - 7.\nStep 2: Combine constants on left: 4x - 8 = 3x - 7.\nStep 3: Move 3x left and -8 right: 1x = -7 - (-8) = 1.\nStep 4: Divide by 1: x = 1 / 1 = 1.\nCheck: LHS = -4, RHS = -4. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "-8x - 5 = 19",
+      "answer": -3,
+      "steps": "Step 1: Move the constant -5 to the other side: -8x = 19 + 5 = 24.\nStep 2: Divide both sides by -8: x = 24 / -8 = -3.\nCheck: -8*(-3) + (-5) = 19 = 19. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "7x + 10 = 8x + 19",
+      "answer": -9,
+      "steps": "Step 1: Move 8x to the left side: (7 - 8)x + 10 = 19 -> -1x + 10 = 19.\nStep 2: Move 10 to the right side: -1x = 19 - (10) = 9.\nStep 3: Divide by -1: x = 9 / -1 = -9.\nCheck: LHS = -53, RHS = -53. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-6(1x - 2) = -18",
+      "answer": 5,
+      "steps": "Step 1: Distribute -6 to BOTH terms inside parentheses: -6x + 12 = -18.\nStep 2: Subtract 12 from both sides: -6x = -18 - (12) = -30.\nStep 3: Divide by -6: x = -30 / -6 = 5.\nCheck: -6*(1*(5) + (-2)) = -18. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "5(1x - 7) + 1 = 3x - 48",
+      "answer": -7,
+      "steps": "Step 1: Distribute 5: 5x - 35 + 1 = 3x - 48.\nStep 2: Combine constants on left: 5x - 34 = 3x - 48.\nStep 3: Move 3x left and -34 right: 2x = -48 - (-34) = -14.\nStep 4: Divide by 2: x = -14 / 2 = -7.\nCheck: LHS = -69, RHS = -69. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "2x + 19 = 37",
+      "answer": 9,
+      "steps": "Step 1: Move the constant 19 to the other side: 2x = 37 - 19 = 18.\nStep 2: Divide both sides by 2: x = 18 / 2 = 9.\nCheck: 2*(9) + (19) = 37 = 37. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "9x - 15 = 7x - 27",
+      "answer": -6,
+      "steps": "Step 1: Move 7x to the left side: (9 - 7)x - 15 = -27 -> 2x - 15 = -27.\nStep 2: Move -15 to the right side: 2x = -27 - (-15) = -12.\nStep 3: Divide by 2: x = -12 / 2 = -6.\nCheck: LHS = -69, RHS = -69. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-2(-3x - 6) = -36",
+      "answer": -8,
+      "steps": "Step 1: Distribute -2 to BOTH terms inside parentheses: 6x + 12 = -36.\nStep 2: Subtract 12 from both sides: 6x = -36 - (12) = -48.\nStep 3: Divide by 6: x = -48 / 6 = -8.\nCheck: -2*(-3*(-8) + (-6)) = -36. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "3(1x - 5) + 3 = 2x - 6",
+      "answer": 6,
+      "steps": "Step 1: Distribute 3: 3x - 15 + 3 = 2x - 6.\nStep 2: Combine constants on left: 3x - 12 = 2x - 6.\nStep 3: Move 2x left and -12 right: 1x = -6 - (-12) = 6.\nStep 4: Divide by 1: x = 6 / 1 = 6.\nCheck: LHS = 6, RHS = 6. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "2x - 20 = -38",
+      "answer": -9,
+      "steps": "Step 1: Move the constant -20 to the other side: 2x = -38 + 20 = -18.\nStep 2: Divide both sides by 2: x = -18 / 2 = -9.\nCheck: 2*(-9) + (-20) = -38 = -38. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "7x + 16 = -2x - 11",
+      "answer": -3,
+      "steps": "Step 1: Move -2x to the left side: (7 - -2)x + 16 = -11 -> 9x + 16 = -11.\nStep 2: Move 16 to the right side: 9x = -11 - (16) = -27.\nStep 3: Divide by 9: x = -27 / 9 = -3.\nCheck: LHS = -5, RHS = -5. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-3(-1x - 3) = -9",
+      "answer": -6,
+      "steps": "Step 1: Distribute -3 to BOTH terms inside parentheses: 3x + 9 = -9.\nStep 2: Subtract 9 from both sides: 3x = -9 - (9) = -18.\nStep 3: Divide by 3: x = -18 / 3 = -6.\nCheck: -3*(-1*(-6) + (-3)) = -9. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-2(4x - 5) - 11 = -2x + 17",
+      "answer": -3,
+      "steps": "Step 1: Distribute -2: -8x + 10 - 11 = -2x + 17.\nStep 2: Combine constants on left: -8x - 1 = -2x + 17.\nStep 3: Move -2x left and -1 right: -6x = 17 - (-1) = 18.\nStep 4: Divide by -6: x = 18 / -6 = -3.\nCheck: LHS = 23, RHS = 23. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "-2x - 14 = -22",
+      "answer": 4,
+      "steps": "Step 1: Move the constant -14 to the other side: -2x = -22 + 14 = -8.\nStep 2: Divide both sides by -2: x = -8 / -2 = 4.\nCheck: -2*(4) + (-14) = -22 = -22. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "2x + 14 = 1x + 22",
+      "answer": 8,
+      "steps": "Step 1: Move 1x to the left side: (2 - 1)x + 14 = 22 -> 1x + 14 = 22.\nStep 2: Move 14 to the right side: 1x = 22 - (14) = 8.\nStep 3: Divide by 1: x = 8 / 1 = 8.\nCheck: LHS = 30, RHS = 30. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "6(4x - 4) = -144",
+      "answer": -5,
+      "steps": "Step 1: Distribute 6 to BOTH terms inside parentheses: 24x - 24 = -144.\nStep 2: Subtract -24 from both sides: 24x = -144 - (-24) = -120.\nStep 3: Divide by 24: x = -120 / 24 = -5.\nCheck: 6*(4*(-5) + (-4)) = -144. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-4(1x + 1) + 7 = -3x + 8",
+      "answer": -5,
+      "steps": "Step 1: Distribute -4: -4x - 4 + 7 = -3x + 8.\nStep 2: Combine constants on left: -4x + 3 = -3x + 8.\nStep 3: Move -3x left and 3 right: -1x = 8 - (3) = 5.\nStep 4: Divide by -1: x = 5 / -1 = -5.\nCheck: LHS = 23, RHS = 23. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "6x - 12 = -36",
+      "answer": -4,
+      "steps": "Step 1: Move the constant -12 to the other side: 6x = -36 + 12 = -24.\nStep 2: Divide both sides by 6: x = -24 / 6 = -4.\nCheck: 6*(-4) + (-12) = -36 = -36. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "2x + 0 = -4x + 72",
+      "answer": 12,
+      "steps": "Step 1: Move -4x to the left side: (2 - -4)x + 0 = 72 -> 6x + 0 = 72.\nStep 2: Move 0 to the right side: 6x = 72 - (0) = 72.\nStep 3: Divide by 6: x = 72 / 6 = 12.\nCheck: LHS = 24, RHS = 24. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "5(-4x - 5) = -265",
+      "answer": 12,
+      "steps": "Step 1: Distribute 5 to BOTH terms inside parentheses: -20x - 25 = -265.\nStep 2: Subtract -25 from both sides: -20x = -265 - (-25) = -240.\nStep 3: Divide by -20: x = -240 / -20 = 12.\nCheck: 5*(-4*(12) + (-5)) = -265. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "2(2x - 5) + 11 = 2x + 3",
+      "answer": 1,
+      "steps": "Step 1: Distribute 2: 4x - 10 + 11 = 2x + 3.\nStep 2: Combine constants on left: 4x + 1 = 2x + 3.\nStep 3: Move 2x left and 1 right: 2x = 3 - (1) = 2.\nStep 4: Divide by 2: x = 2 / 2 = 1.\nCheck: LHS = 5, RHS = 5. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "6x - 11 = 37",
+      "answer": 8,
+      "steps": "Step 1: Move the constant -11 to the other side: 6x = 37 + 11 = 48.\nStep 2: Divide both sides by 6: x = 48 / 6 = 8.\nCheck: 6*(8) + (-11) = 37 = 37. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "7x - 16 = 8x - 28",
+      "answer": 12,
+      "steps": "Step 1: Move 8x to the left side: (7 - 8)x - 16 = -28 -> -1x - 16 = -28.\nStep 2: Move -16 to the right side: -1x = -28 - (-16) = -12.\nStep 3: Divide by -1: x = -12 / -1 = 12.\nCheck: LHS = 68, RHS = 68. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-2(3x - 1) = 14",
+      "answer": -2,
+      "steps": "Step 1: Distribute -2 to BOTH terms inside parentheses: -6x + 2 = 14.\nStep 2: Subtract 2 from both sides: -6x = 14 - (2) = 12.\nStep 3: Divide by -6: x = 12 / -6 = -2.\nCheck: -2*(3*(-2) + (-1)) = 14. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-2(2x - 1) - 8 = -2x - 20",
+      "answer": 7,
+      "steps": "Step 1: Distribute -2: -4x + 2 - 8 = -2x - 20.\nStep 2: Combine constants on left: -4x - 6 = -2x - 20.\nStep 3: Move -2x left and -6 right: -2x = -20 - (-6) = -14.\nStep 4: Divide by -2: x = -14 / -2 = 7.\nCheck: LHS = -34, RHS = -34. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "8x + 11 = 35",
+      "answer": 3,
+      "steps": "Step 1: Move the constant 11 to the other side: 8x = 35 - 11 = 24.\nStep 2: Divide both sides by 8: x = 24 / 8 = 3.\nCheck: 8*(3) + (11) = 35 = 35. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "6x - 6 = -5x - 50",
+      "answer": -4,
+      "steps": "Step 1: Move -5x to the left side: (6 - -5)x - 6 = -50 -> 11x - 6 = -50.\nStep 2: Move -6 to the right side: 11x = -50 - (-6) = -44.\nStep 3: Divide by 11: x = -44 / 11 = -4.\nCheck: LHS = -30, RHS = -30. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-6(-1x + 2) = -6",
+      "answer": 1,
+      "steps": "Step 1: Distribute -6 to BOTH terms inside parentheses: 6x - 12 = -6.\nStep 2: Subtract -12 from both sides: 6x = -6 - (-12) = 6.\nStep 3: Divide by 6: x = 6 / 6 = 1.\nCheck: -6*(-1*(1) + (2)) = -6. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "2(1x + 6) + 0 = -3x + 52",
+      "answer": 8,
+      "steps": "Step 1: Distribute 2: 2x + 12 + 0 = -3x + 52.\nStep 2: Combine constants on left: 2x + 12 = -3x + 52.\nStep 3: Move -3x left and 12 right: 5x = 52 - (12) = 40.\nStep 4: Divide by 5: x = 40 / 5 = 8.\nCheck: LHS = 28, RHS = 28. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "5x + 9 = -11",
+      "answer": -4,
+      "steps": "Step 1: Move the constant 9 to the other side: 5x = -11 - 9 = -20.\nStep 2: Divide both sides by 5: x = -20 / 5 = -4.\nCheck: 5*(-4) + (9) = -11 = -11. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "6x + 11 = -5x + 110",
+      "answer": 9,
+      "steps": "Step 1: Move -5x to the left side: (6 - -5)x + 11 = 110 -> 11x + 11 = 110.\nStep 2: Move 11 to the right side: 11x = 110 - (11) = 99.\nStep 3: Divide by 11: x = 99 / 11 = 9.\nCheck: LHS = 65, RHS = 65. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-2(-3x - 3) = 78",
+      "answer": 12,
+      "steps": "Step 1: Distribute -2 to BOTH terms inside parentheses: 6x + 6 = 78.\nStep 2: Subtract 6 from both sides: 6x = 78 - (6) = 72.\nStep 3: Divide by 6: x = 72 / 6 = 12.\nCheck: -2*(-3*(12) + (-3)) = 78. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "3(4x + 7) - 11 = 2x - 70",
+      "answer": -8,
+      "steps": "Step 1: Distribute 3: 12x + 21 - 11 = 2x - 70.\nStep 2: Combine constants on left: 12x + 10 = 2x - 70.\nStep 3: Move 2x left and 10 right: 10x = -70 - (10) = -80.\nStep 4: Divide by 10: x = -80 / 10 = -8.\nCheck: LHS = -86, RHS = -86. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "5x - 17 = -72",
+      "answer": -11,
+      "steps": "Step 1: Move the constant -17 to the other side: 5x = -72 + 17 = -55.\nStep 2: Divide both sides by 5: x = -55 / 5 = -11.\nCheck: 5*(-11) + (-17) = -72 = -72. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "2x - 10 = 3x - 7",
+      "answer": -3,
+      "steps": "Step 1: Move 3x to the left side: (2 - 3)x - 10 = -7 -> -1x - 10 = -7.\nStep 2: Move -10 to the right side: -1x = -7 - (-10) = 3.\nStep 3: Divide by -1: x = 3 / -1 = -3.\nCheck: LHS = -16, RHS = -16. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "3(-3x - 3) = -63",
+      "answer": 6,
+      "steps": "Step 1: Distribute 3 to BOTH terms inside parentheses: -9x - 9 = -63.\nStep 2: Subtract -9 from both sides: -9x = -63 - (-9) = -54.\nStep 3: Divide by -9: x = -54 / -9 = 6.\nCheck: 3*(-3*(6) + (-3)) = -63. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "5(3x - 2) + 11 = -2x + 86",
+      "answer": 5,
+      "steps": "Step 1: Distribute 5: 15x - 10 + 11 = -2x + 86.\nStep 2: Combine constants on left: 15x + 1 = -2x + 86.\nStep 3: Move -2x left and 1 right: 17x = 86 - (1) = 85.\nStep 4: Divide by 17: x = 85 / 17 = 5.\nCheck: LHS = 76, RHS = 76. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "3x + 5 = 32",
+      "answer": 9,
+      "steps": "Step 1: Move the constant 5 to the other side: 3x = 32 - 5 = 27.\nStep 2: Divide both sides by 3: x = 27 / 3 = 9.\nCheck: 3*(9) + (5) = 32 = 32. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "4x + 13 = 5x + 19",
+      "answer": -6,
+      "steps": "Step 1: Move 5x to the left side: (4 - 5)x + 13 = 19 -> -1x + 13 = 19.\nStep 2: Move 13 to the right side: -1x = 19 - (13) = 6.\nStep 3: Divide by -1: x = 6 / -1 = -6.\nCheck: LHS = -11, RHS = -11. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-3(3x - 7) = 21",
+      "answer": 0,
+      "steps": "Step 1: Distribute -3 to BOTH terms inside parentheses: -9x + 21 = 21.\nStep 2: Subtract 21 from both sides: -9x = 21 - (21) = 0.\nStep 3: Divide by -9: x = 0 / -9 = 0.\nCheck: -3*(3*(0) + (-7)) = 21. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-4(1x + 6) + 10 = 4x + 42",
+      "answer": -7,
+      "steps": "Step 1: Distribute -4: -4x - 24 + 10 = 4x + 42.\nStep 2: Combine constants on left: -4x - 14 = 4x + 42.\nStep 3: Move 4x left and -14 right: -8x = 42 - (-14) = 56.\nStep 4: Divide by -8: x = 56 / -8 = -7.\nCheck: LHS = 14, RHS = 14. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "8x + 20 = -4",
+      "answer": -3,
+      "steps": "Step 1: Move the constant 20 to the other side: 8x = -4 - 20 = -24.\nStep 2: Divide both sides by 8: x = -24 / 8 = -3.\nCheck: 8*(-3) + (20) = -4 = -4. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "6x + 5 = -3x + 14",
+      "answer": 1,
+      "steps": "Step 1: Move -3x to the left side: (6 - -3)x + 5 = 14 -> 9x + 5 = 14.\nStep 2: Move 5 to the right side: 9x = 14 - (5) = 9.\nStep 3: Divide by 9: x = 9 / 9 = 1.\nCheck: LHS = 11, RHS = 11. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-3(-2x + 7) = 15",
+      "answer": 6,
+      "steps": "Step 1: Distribute -3 to BOTH terms inside parentheses: 6x - 21 = 15.\nStep 2: Subtract -21 from both sides: 6x = 15 - (-21) = 36.\nStep 3: Divide by 6: x = 36 / 6 = 6.\nCheck: -3*(-2*(6) + (7)) = 15. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "4(1x + 3) + 12 = 3x + 18",
+      "answer": -6,
+      "steps": "Step 1: Distribute 4: 4x + 12 + 12 = 3x + 18.\nStep 2: Combine constants on left: 4x + 24 = 3x + 18.\nStep 3: Move 3x left and 24 right: 1x = 18 - (24) = -6.\nStep 4: Divide by 1: x = -6 / 1 = -6.\nCheck: LHS = 0, RHS = 0. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "-8x + 9 = 81",
+      "answer": -9,
+      "steps": "Step 1: Move the constant 9 to the other side: -8x = 81 - 9 = 72.\nStep 2: Divide both sides by -8: x = 72 / -8 = -9.\nCheck: -8*(-9) + (9) = 81 = 81. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "7x - 8 = 2x - 18",
+      "answer": -2,
+      "steps": "Step 1: Move 2x to the left side: (7 - 2)x - 8 = -18 -> 5x - 8 = -18.\nStep 2: Move -8 to the right side: 5x = -18 - (-8) = -10.\nStep 3: Divide by 5: x = -10 / 5 = -2.\nCheck: LHS = -22, RHS = -22. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "5(-1x + 6) = 65",
+      "answer": -7,
+      "steps": "Step 1: Distribute 5 to BOTH terms inside parentheses: -5x + 30 = 65.\nStep 2: Subtract 30 from both sides: -5x = 65 - (30) = 35.\nStep 3: Divide by -5: x = 35 / -5 = -7.\nCheck: 5*(-1*(-7) + (6)) = 65. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-3(1x - 2) + 11 = -4x + 22",
+      "answer": 5,
+      "steps": "Step 1: Distribute -3: -3x + 6 + 11 = -4x + 22.\nStep 2: Combine constants on left: -3x + 17 = -4x + 22.\nStep 3: Move -4x left and 17 right: 1x = 22 - (17) = 5.\nStep 4: Divide by 1: x = 5 / 1 = 5.\nCheck: LHS = 2, RHS = 2. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "-4x - 4 = 44",
+      "answer": -12,
+      "steps": "Step 1: Move the constant -4 to the other side: -4x = 44 + 4 = 48.\nStep 2: Divide both sides by -4: x = 48 / -4 = -12.\nCheck: -4*(-12) + (-4) = 44 = 44. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "4x - 10 = 5x - 22",
+      "answer": 12,
+      "steps": "Step 1: Move 5x to the left side: (4 - 5)x - 10 = -22 -> -1x - 10 = -22.\nStep 2: Move -10 to the right side: -1x = -22 - (-10) = -12.\nStep 3: Divide by -1: x = -12 / -1 = 12.\nCheck: LHS = 38, RHS = 38. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-2(-1x - 6) = 28",
+      "answer": 8,
+      "steps": "Step 1: Distribute -2 to BOTH terms inside parentheses: 2x + 12 = 28.\nStep 2: Subtract 12 from both sides: 2x = 28 - (12) = 16.\nStep 3: Divide by 2: x = 16 / 2 = 8.\nCheck: -2*(-1*(8) + (-6)) = 28. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-3(1x + 2) - 6 = 4x + 2",
+      "answer": -2,
+      "steps": "Step 1: Distribute -3: -3x - 6 - 6 = 4x + 2.\nStep 2: Combine constants on left: -3x - 12 = 4x + 2.\nStep 3: Move 4x left and -12 right: -7x = 2 - (-12) = 14.\nStep 4: Divide by -7: x = 14 / -7 = -2.\nCheck: LHS = -6, RHS = -6. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "-5x + 10 = 55",
+      "answer": -9,
+      "steps": "Step 1: Move the constant 10 to the other side: -5x = 55 - 10 = 45.\nStep 2: Divide both sides by -5: x = 45 / -5 = -9.\nCheck: -5*(-9) + (10) = 55 = 55. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "6x - 10 = -3x + 35",
+      "answer": 5,
+      "steps": "Step 1: Move -3x to the left side: (6 - -3)x - 10 = 35 -> 9x - 10 = 35.\nStep 2: Move -10 to the right side: 9x = 35 - (-10) = 45.\nStep 3: Divide by 9: x = 45 / 9 = 5.\nCheck: LHS = 20, RHS = 20. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-4(4x + 6) = 40",
+      "answer": -4,
+      "steps": "Step 1: Distribute -4 to BOTH terms inside parentheses: -16x - 24 = 40.\nStep 2: Subtract -24 from both sides: -16x = 40 - (-24) = 64.\nStep 3: Divide by -16: x = 64 / -16 = -4.\nCheck: -4*(4*(-4) + (6)) = 40. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-5(2x - 2) - 10 = 5x - 105",
+      "answer": 7,
+      "steps": "Step 1: Distribute -5: -10x + 10 - 10 = 5x - 105.\nStep 2: Combine constants on left: -10x + 0 = 5x - 105.\nStep 3: Move 5x left and 0 right: -15x = -105 - (0) = -105.\nStep 4: Divide by -15: x = -105 / -15 = 7.\nCheck: LHS = -70, RHS = -70. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 1,
+      "equation": "-4x - 20 = -4",
+      "answer": -4,
+      "steps": "Step 1: Move the constant -20 to the other side: -4x = -4 + 20 = 16.\nStep 2: Divide both sides by -4: x = 16 / -4 = -4.\nCheck: -4*(-4) + (-20) = -4 = -4. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "7x - 9 = -5x - 129",
+      "answer": -10,
+      "steps": "Step 1: Move -5x to the left side: (7 - -5)x - 9 = -129 -> 12x - 9 = -129.\nStep 2: Move -9 to the right side: 12x = -129 - (-9) = -120.\nStep 3: Divide by 12: x = -120 / 12 = -10.\nCheck: LHS = -79, RHS = -79. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-3(-2x + 6) = -24",
+      "answer": -1,
+      "steps": "Step 1: Distribute -3 to BOTH terms inside parentheses: 6x - 18 = -24.\nStep 2: Subtract -18 from both sides: 6x = -24 - (-18) = -6.\nStep 3: Divide by 6: x = -6 / 6 = -1.\nCheck: -3*(-2*(-1) + (6)) = -24. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "-2(3x - 5) + 12 = 5x + 33",
+      "answer": -1,
+      "steps": "Step 1: Distribute -2: -6x + 10 + 12 = 5x + 33.\nStep 2: Combine constants on left: -6x + 22 = 5x + 33.\nStep 3: Move 5x left and 22 right: -11x = 33 - (22) = 11.\nStep 4: Divide by -11: x = 11 / -11 = -1.\nCheck: LHS = 28, RHS = 28. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    }
+  ],
+  "model2_20trial": [
+    {
+      "tier": 1,
+      "equation": "6x + 10 = 82",
+      "answer": 12,
+      "steps": "Step 1: Move the constant 10 to the other side: 6x = 82 - 10 = 72.\nStep 2: Divide both sides by 6: x = 72 / 6 = 12.\nCheck: 6*(12) + (10) = 82 = 82. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 1,
+      "equation": "-3x - 8 = -11",
+      "answer": 1,
+      "steps": "Step 1: Move the constant -8 to the other side: -3x = -11 + 8 = -3.\nStep 2: Divide both sides by -3: x = -3 / -3 = 1.\nCheck: -3*(1) + (-8) = -11 = -11. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 1,
+      "equation": "6x - 17 = 37",
+      "answer": 9,
+      "steps": "Step 1: Move the constant -17 to the other side: 6x = 37 + 17 = 54.\nStep 2: Divide both sides by 6: x = 54 / 6 = 9.\nCheck: 6*(9) + (-17) = 37 = 37. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 1,
+      "equation": "8x + 8 = 16",
+      "answer": 1,
+      "steps": "Step 1: Move the constant 8 to the other side: 8x = 16 - 8 = 8.\nStep 2: Divide both sides by 8: x = 8 / 8 = 1.\nCheck: 8*(1) + (8) = 16 = 16. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 1,
+      "equation": "4x - 8 = -52",
+      "answer": -11,
+      "steps": "Step 1: Move the constant -8 to the other side: 4x = -52 + 8 = -44.\nStep 2: Divide both sides by 4: x = -44 / 4 = -11.\nCheck: 4*(-11) + (-8) = -52 = -52. Correct.",
+      "rule": "Always reverse addition/subtraction first, then divide by the coefficient of x."
+    },
+    {
+      "tier": 2,
+      "equation": "9x + 15 = 6x + 6",
+      "answer": -3,
+      "steps": "Step 1: Move 6x to the left side: (9 - 6)x + 15 = 6 -> 3x + 15 = 6.\nStep 2: Move 15 to the right side: 3x = 6 - (15) = -9.\nStep 3: Divide by 3: x = -9 / 3 = -3.\nCheck: LHS = -12, RHS = -12. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 2,
+      "equation": "8x + 12 = 1x - 16",
+      "answer": -4,
+      "steps": "Step 1: Move 1x to the left side: (8 - 1)x + 12 = -16 -> 7x + 12 = -16.\nStep 2: Move 12 to the right side: 7x = -16 - (12) = -28.\nStep 3: Divide by 7: x = -28 / 7 = -4.\nCheck: LHS = -20, RHS = -20. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 2,
+      "equation": "8x - 16 = 3x - 46",
+      "answer": -6,
+      "steps": "Step 1: Move 3x to the left side: (8 - 3)x - 16 = -46 -> 5x - 16 = -46.\nStep 2: Move -16 to the right side: 5x = -46 - (-16) = -30.\nStep 3: Divide by 5: x = -30 / 5 = -6.\nCheck: LHS = -64, RHS = -64. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 2,
+      "equation": "5x + 10 = -1x + 46",
+      "answer": 6,
+      "steps": "Step 1: Move -1x to the left side: (5 - -1)x + 10 = 46 -> 6x + 10 = 46.\nStep 2: Move 10 to the right side: 6x = 46 - (10) = 36.\nStep 3: Divide by 6: x = 36 / 6 = 6.\nCheck: LHS = 40, RHS = 40. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 2,
+      "equation": "9x - 16 = -1x + 34",
+      "answer": 5,
+      "steps": "Step 1: Move -1x to the left side: (9 - -1)x - 16 = 34 -> 10x - 16 = 34.\nStep 2: Move -16 to the right side: 10x = 34 - (-16) = 50.\nStep 3: Divide by 10: x = 50 / 10 = 5.\nCheck: LHS = 29, RHS = 29. Match!",
+      "rule": "Combine x terms on one side carefully watching signs, then move constants to the opposite side."
+    },
+    {
+      "tier": 3,
+      "equation": "-5(-4x + 5) = -105",
+      "answer": -4,
+      "steps": "Step 1: Distribute -5 to BOTH terms inside parentheses: 20x - 25 = -105.\nStep 2: Subtract -25 from both sides: 20x = -105 - (-25) = -80.\nStep 3: Divide by 20: x = -80 / 20 = -4.\nCheck: -5*(-4*(-4) + (5)) = -105. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 3,
+      "equation": "-6(-2x - 2) = 0",
+      "answer": -1,
+      "steps": "Step 1: Distribute -6 to BOTH terms inside parentheses: 12x + 12 = 0.\nStep 2: Subtract 12 from both sides: 12x = 0 - (12) = -12.\nStep 3: Divide by 12: x = -12 / 12 = -1.\nCheck: -6*(-2*(-1) + (-2)) = 0. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 3,
+      "equation": "-5(2x - 4) = 50",
+      "answer": -3,
+      "steps": "Step 1: Distribute -5 to BOTH terms inside parentheses: -10x + 20 = 50.\nStep 2: Subtract 20 from both sides: -10x = 50 - (20) = 30.\nStep 3: Divide by -10: x = 30 / -10 = -3.\nCheck: -5*(2*(-3) + (-4)) = 50. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 3,
+      "equation": "-3(3x - 1) = 21",
+      "answer": -2,
+      "steps": "Step 1: Distribute -3 to BOTH terms inside parentheses: -9x + 3 = 21.\nStep 2: Subtract 3 from both sides: -9x = 21 - (3) = 18.\nStep 3: Divide by -9: x = 18 / -9 = -2.\nCheck: -3*(3*(-2) + (-1)) = 21. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 3,
+      "equation": "2(-1x + 2) = 4",
+      "answer": 0,
+      "steps": "Step 1: Distribute 2 to BOTH terms inside parentheses: -2x + 4 = 4.\nStep 2: Subtract 4 from both sides: -2x = 4 - (4) = 0.\nStep 3: Divide by -2: x = 0 / -2 = 0.\nCheck: 2*(-1*(0) + (2)) = 4. Match!",
+      "rule": "Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses."
+    },
+    {
+      "tier": 4,
+      "equation": "3(4x + 6) - 5 = 1x + 24",
+      "answer": 1,
+      "steps": "Step 1: Distribute 3: 12x + 18 - 5 = 1x + 24.\nStep 2: Combine constants on left: 12x + 13 = 1x + 24.\nStep 3: Move 1x left and 13 right: 11x = 24 - (13) = 11.\nStep 4: Divide by 11: x = 11 / 11 = 1.\nCheck: LHS = 25, RHS = 25. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 4,
+      "equation": "-2(4x - 1) + 4 = 5x + 97",
+      "answer": -7,
+      "steps": "Step 1: Distribute -2: -8x + 2 + 4 = 5x + 97.\nStep 2: Combine constants on left: -8x + 6 = 5x + 97.\nStep 3: Move 5x left and 6 right: -13x = 97 - (6) = 91.\nStep 4: Divide by -13: x = 91 / -13 = -7.\nCheck: LHS = 62, RHS = 62. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 4,
+      "equation": "3(4x - 5) - 5 = 4x + 4",
+      "answer": 3,
+      "steps": "Step 1: Distribute 3: 12x - 15 - 5 = 4x + 4.\nStep 2: Combine constants on left: 12x - 20 = 4x + 4.\nStep 3: Move 4x left and -20 right: 8x = 4 - (-20) = 24.\nStep 4: Divide by 8: x = 24 / 8 = 3.\nCheck: LHS = 16, RHS = 16. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 4,
+      "equation": "3(1x - 4) + 6 = 1x + 0",
+      "answer": 3,
+      "steps": "Step 1: Distribute 3: 3x - 12 + 6 = 1x + 0.\nStep 2: Combine constants on left: 3x - 6 = 1x + 0.\nStep 3: Move 1x left and -6 right: 2x = 0 - (-6) = 6.\nStep 4: Divide by 2: x = 6 / 2 = 3.\nCheck: LHS = 3, RHS = 3. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    },
+    {
+      "tier": 4,
+      "equation": "-4(4x + 3) - 2 = -4x + 82",
+      "answer": -8,
+      "steps": "Step 1: Distribute -4: -16x - 12 - 2 = -4x + 82.\nStep 2: Combine constants on left: -16x - 14 = -4x + 82.\nStep 3: Move -4x left and -14 right: -12x = 82 - (-14) = 96.\nStep 4: Divide by -12: x = 96 / -12 = -8.\nCheck: LHS = 114, RHS = 114. Match!",
+      "rule": "Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide."
+    }
+  ],
+  "test_5q": [
+    {
+      "tier": 1,
+      "equation": "7x - 19 = 30",
+      "answer": 7
+    },
+    {
+      "tier": 2,
+      "equation": "9x - 14 = 4x + 21",
+      "answer": 7
+    },
+    {
+      "tier": 3,
+      "equation": "-4(2x - 5) = 36",
+      "answer": -2
+    },
+    {
+      "tier": 4,
+      "equation": "3(2x - 7) + 4 = 2x + 11",
+      "answer": 7
+    },
+    {
+      "tier": 4,
+      "equation": "-2(3x + 4) + 10 = 2x - 14",
+      "answer": 2
+    }
+  ]
+}

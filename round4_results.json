@@ -1,0 +1,62 @@
+{
+  "runtime_s": 122.6,
+  "patch_losses": [
+    0.6246,
+    0.6041,
+    0.5872
+  ],
+  "correct": 5,
+  "total": 5,
+  "items": [
+    {
+      "i": 1,
+      "t": 1,
+      "eq": "5x - 14 = 26",
+      "exp": 8,
+      "pred": 8,
+      "ok": true,
+      "sec": 7.1,
+      "out": "Step 1: Add 14 to both sides of the equation.\n5x - 14 + 14 = 26 + 14\n5x = 40.\nStep 2: Divide both sides by 5.\n5x/5 = 40/5\nx = 8.\nANSWER: 8."
+    },
+    {
+      "i": 2,
+      "t": 2,
+      "eq": "9x - 11 = 4x + 29",
+      "exp": 8,
+      "pred": 8,
+      "ok": true,
+      "sec": 12.3,
+      "out": "Step 1: Move all terms containing x to one side of the equation and constant terms to the other side.\n9x - 4x = 29 + 11.\nStep 2: Simplify both sides.\n5x = 40.\nStep 3: Divide both sides by 5.\nx = 8.\nCheck: Substitute x = 8 back into the original equation: 9(8) - 11 = 4(8) + 29. This simplifies to 72 - 11 = 32 + 29, which is true.\nANSWER: 8"
+    },
+    {
+      "i": 3,
+      "t": 3,
+      "eq": "-5(2x - 3) = 45",
+      "exp": -3,
+      "pred": -3,
+      "ok": true,
+      "sec": 17.1,
+      "out": "Step 1: Distribute the -5 to both terms inside parentheses.\n-5 * 2x + (-5) * (-3) = 45\n-10x + 15 = 45\nStep 2: Subtract 15 from both sides of the equation.\n-10x + 15 - 15 = 45 - 15\n-10x = 30\nStep 3: Divide both sides by -10.\n(-10x)/(-10) = 30/(-10)\nx = -3\nCheck: Substitute x = -3 back into the original equation:\n-5*(2*(-3) - 3) = -5*(-6 - 3) = -5*(-9) = 45\nThe check confirms that our solution is correct. Therefore, the answer is -3."
+    },
+    {
+      "i": 4,
+      "t": 4,
+      "eq": "3(2x - 4) + 5 = 2x + 13",
+      "exp": 5,
+      "pred": 5,
+      "ok": true,
+      "sec": 19.6,
+      "out": "Step 1: Distribute the 3 to both terms inside parentheses.\n3*(2x - 4) + 5 = 2x + 13\n6x - 12 + 5 = 2x + 13\nStep 2: Combine like terms on the left side of the equation.\n6x - 7 = 2x + 13\nStep 3: Move all terms containing x to one side and constants to the other side. Subtract 2x from both sides:\n6x - 2x - 7 = 13\n4x - 7 = 13\nStep 4: Add 7 to both sides to isolate the term with x:\n4x - 7 + 7 = 13 + 7\n4x = 20\nStep 5: Divide both sides by 4 to solve for x:\n4x / 4 = 20 / 4\nx = 5.\nANSWER: 5"
+    },
+    {
+      "i": 5,
+      "t": 4,
+      "eq": "-2(3x + 2) + 16 = 2x - 12",
+      "exp": 3,
+      "pred": 3,
+      "ok": true,
+      "sec": 24.1,
+      "out": "Let's solve this step by step:\nStep 1: Distribute the -2 to both terms inside parentheses.\n-2*(3x) + (-2)*2 + 16 = 2x - 12\n-6x - 4 + 16 = 2x - 12\nStep 2: Combine like terms on the left side of the equation.\n-6x + 12 = 2x - 12\nStep 3: Move all terms with 'x' to one side and constants to the other side. Let's move -6x to the right side by adding 6x to both sides.\n-6x + 6x + 12 = 2x + 6x - 12\n12 = 8x - 12\nStep 4: Add 12 to both sides to isolate the term with 'x'.\n12 + 12 = 8x - 12 + 12\n24 = 8x\nStep 5: Divide both sides by 8 to find the value of x.\n24 \u00f7 8 = 8x \u00f7 8\n3 = x\nANSWER: 3"
+    }
+  ]
+}

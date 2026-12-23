@@ -1,0 +1,120 @@
+{
+  "runtime_seconds": 37.7,
+  "foundation_loss": 2.1801,
+  "practice_correct": 1,
+  "practice_total": 6,
+  "own_mistakes_learned": 5,
+  "practice_log": [
+    {
+      "i": 1,
+      "t": 2,
+      "eq": "9x + 6 = -3x - 30",
+      "exp": -3,
+      "pred": 15,
+      "ok": false,
+      "fb": "Mistake: got 15, correct is -3. Fix: 12x + 6 = -30 -> 12x = -36 -> x = -3"
+    },
+    {
+      "i": 2,
+      "t": 3,
+      "eq": "-3(-2x + 4) = -30",
+      "exp": -3,
+      "pred": -3,
+      "ok": true,
+      "fb": "Correct!"
+    },
+    {
+      "i": 3,
+      "t": 3,
+      "eq": "-5(2x - 3) = 45",
+      "exp": -3,
+      "pred": 6,
+      "ok": false,
+      "fb": "Mistake: got 6, correct is -3. Fix: -10x + 15 = 45 -> -10x = 30 -> x = -3"
+    },
+    {
+      "i": 4,
+      "t": 3,
+      "eq": "4(2x - 5) = -4",
+      "exp": 2,
+      "pred": -1,
+      "ok": false,
+      "fb": "Mistake: got -1, correct is 2. Fix: 8x - 20 = -4 -> 8x = 16 -> x = 2"
+    },
+    {
+      "i": 5,
+      "t": 4,
+      "eq": "3(2x + 4) - 5 = -2x + 31",
+      "exp": 3,
+      "pred": 7,
+      "ok": false,
+      "fb": "Mistake: got 7, correct is 3. Fix: 6x + 7 = -2x + 31 -> 8x = 24 -> x = 3"
+    },
+    {
+      "i": 6,
+      "t": 4,
+      "eq": "-2(3x - 4) + 5 = x - 15",
+      "exp": 4,
+      "pred": 8,
+      "ok": false,
+      "fb": "Mistake: got 8, correct is 4. Fix: -6x + 13 = x - 15 -> -7x = -28 -> x = 4"
+    }
+  ],
+  "eval_round3": {
+    "label": "Model 2 (Round 3)",
+    "correct": 0,
+    "total": 5,
+    "items": [
+      {
+        "i": 1,
+        "t": 1,
+        "eq": "6x - 17 = 25",
+        "exp": 7,
+        "pred": 8,
+        "ok": false,
+        "sec": 0.8,
+        "out": "ANSWER: 8"
+      },
+      {
+        "i": 2,
+        "t": 2,
+        "eq": "10x - 8 = 5x + 27",
+        "exp": 7,
+        "pred": 9,
+        "ok": false,
+        "sec": 0.9,
+        "out": "ANSWER: 9"
+      },
+      {
+        "i": 3,
+        "t": 3,
+        "eq": "-4(3x - 2) = 44",
+        "exp": -3,
+        "pred": 5,
+        "ok": false,
+        "sec": 0.8,
+        "out": "ANSWER: 5"
+      },
+      {
+        "i": 4,
+        "t": 4,
+        "eq": "5(2x - 3) + 6 = 4x + 15",
+        "exp": 4,
+        "pred": 7,
+        "ok": false,
+        "sec": 0.8,
+        "out": "ANSWER: 7"
+      },
+      {
+        "i": 5,
+        "t": 4,
+        "eq": "-2(4x + 3) + 14 = 3x - 25",
+        "exp": 3,
+        "pred": 0,
+        "ok": false,
+        "sec": 0.8,
+        "out": "ANSWER: 0"
+      }
+    ]
+  }
+}

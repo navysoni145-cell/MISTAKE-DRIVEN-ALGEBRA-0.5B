@@ -1,0 +1,62 @@
+{
+  "runtime_s": 188.8,
+  "correct": 5,
+  "total": 5,
+  "items": [
+    {
+      "i": 1,
+      "t": 1,
+      "var": "x",
+      "eq": "7x + 15 = 43",
+      "exp": 4,
+      "pred": 4,
+      "ok": true,
+      "sec": 104.4,
+      "out": "To solve the equation \\(7x + 15 = 43\\), follow these steps:\nStep 1: Subtract 15 from both sides of the equation to isolate the term with x.\n\\(7x + 15 - 15 = 43 - 15\\)\nThis simplifies to:\n\\(7x = 28\\).\nStep 2: Divide both sides by 7 to isolate x.\n\\(7x / 7 = 28 / 7\\)\nThis gives us:\n\\(x = 4\\).\nSo, the solution is \\(x = 4\\)."
+    },
+    {
+      "i": 2,
+      "t": 2,
+      "var": "x",
+      "eq": "8x + 19 = 3x + 4",
+      "exp": -3,
+      "pred": -3,
+      "ok": true,
+      "sec": 23.9,
+      "out": "To solve the equation \\(8x + 19 = 3x + 4\\), we need to isolate the variable \\(x\\) on one side of the equation. Here's how we can do it step-by-step:\n\nStep 1: Subtract \\(3x\\) from both sides:\n\\[8x - 3x + 19 = 3x - 3x + 4\\]\nThis simplifies to:\n\\[5x + 19 = 4\\]\n\nStep 2: Subtract 19 from both sides:\n\\[5x + 19 - 19 = 4 - 19\\]\nThis simplifies to:\n\\[5x = -15\\]\n\nStep 3: Divide both sides by 5:\n\\[x = \\frac{-15}{5}\\]\nThis gives us:\n\\[x = -3\\]\n\nSo, the solution is \\(x = -3\\)."
+    },
+    {
+      "i": 3,
+      "t": 3,
+      "var": "x",
+      "eq": "-6(2x + 1) = 18",
+      "exp": -2,
+      "pred": -2,
+      "ok": true,
+      "sec": 19.0,
+      "out": "To solve the equation \\(-6(2x + 1) = 18\\), we will follow these steps:\n\n1. Distribute the \\(-6\\) on the left side of the equation.\n2. Simplify the resulting equation.\n3. Isolate \\(x\\) to find its value.\n\nLet's start with step 1:\n\\[\n-6(2x + 1) = 18\n\\]\nDistribute \\(-6\\) across the parentheses:\n\\[\n-6 \\cdot 2x + (-6) \\cdot 1 = 18\n\\]\nThis simplifies to:\n\\[\n-12x - 6 = 18\n\\]\n\nNext, move all terms involving \\(x\\) to one side and constant terms to the other side:\n\\[\n-12x = 18 + 6\n\\]\nCombine the constants on the right side:\n\\[\n-12x = 24\n\\]\nNow, divide both sides by \\(-12\\) to isolate \\(x\\):\n\\[\nx = \\frac{24}{-12}\n\\]\nSimplify the fraction:\n\\[\nx = -2\n\\]\n\nSo, the solution is:\n\\[\n\\boxed{-2}\n\\]"
+    },
+    {
+      "i": 4,
+      "t": 4,
+      "var": "x",
+      "eq": "4(3x - 2) - 5 = 2x + 17",
+      "exp": 3,
+      "pred": 3,
+      "ok": true,
+      "sec": 18.1,
+      "out": "To solve the equation \\(4(3x - 2) - 5 = 2x + 17\\), we will follow these steps:\n\n1. Distribute the 4 on the left side of the equation.\n2. Combine like terms.\n3. Isolate the variable term on one side of the equation.\n4. Solve for x.\n\nLet's start with step 1: distribute the 4:\n\\[4 \\cdot (3x - 2) - 5 = 2x + 17\\]\n\\[12x - 8 - 5 = 2x + 17\\]\n\nNext, combine the constant terms on the left side:\n\\[12x - 13 = 2x + 17\\]\n\nNow, move all terms involving x to one side and constants to the other side:\n\\[12x - 2x = 17 + 13\\]\n\\[10x = 30\\]\n\nFinally, divide both sides by 10 to isolate x:\n\\[x = \\frac{30}{10}\\]\n\\[x = 3\\]\n\nSo, the solution is:\n\\[\\boxed{x = 3}\\]"
+    },
+    {
+      "i": 5,
+      "t": 4,
+      "var": "alpha",
+      "eq": "-3(2alpha - 5) + 10 = 2alpha - 7",
+      "exp": 4,
+      "pred": 4,
+      "ok": true,
+      "sec": 20.1,
+      "out": "To solve the equation \\(-3(2\\alpha - 5) + 10 = 2\\alpha - 7\\) for \\(\\alpha\\), we will follow these steps:\n\n1. Distribute the -3 on the left side of the equation.\n2. Combine like terms.\n3. Isolate \\(\\alpha\\) on one side of the equation.\n4. Solve for \\(\\alpha\\).\n\nLet's start with the given equation:\n\\[\n-3(2\\alpha - 5) + 10 = 2\\alpha - 7\n\\]\n\nFirst, distribute the -3 on the left side:\n\\[\n-6\\alpha + 15 + 10 = 2\\alpha - 7\n\\]\nCombine the constants on the left side:\n\\[\n-6\\alpha + 25 = 2\\alpha - 7\n\\]\nNext, move all terms involving \\(\\alpha\\) to one side and constant terms to the other side:\n\\[\n-6\\alpha - 2\\alpha = -7 - 25\n\\]\nCombine like terms:\n\\[\n-8\\alpha = -32\n\\]\nNow, divide both sides by -8 to isolate \\(\\alpha\\):\n\\[\n\\alpha = \\frac{-32}{-8} = 4\n\\]\nSo"
+    }
+  ]
+}

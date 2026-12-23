@@ -1,0 +1,531 @@
+{
+  "model": "Model 2 (Round 4 pure weights, zero guidance)",
+  "total_questions": 50,
+  "correct": 32,
+  "accuracy_pct": 64.0,
+  "runtime_s": 244.9,
+  "by_tier": {
+    "Tier 1": {
+      "correct": 14,
+      "total": 15,
+      "pct": 93.3
+    },
+    "Tier 2": {
+      "correct": 11,
+      "total": 15,
+      "pct": 73.3
+    },
+    "Tier 3": {
+      "correct": 6,
+      "total": 10,
+      "pct": 60.0
+    },
+    "Tier 4": {
+      "correct": 1,
+      "total": 10,
+      "pct": 10.0
+    }
+  },
+  "items": [
+    {
+      "idx": 1,
+      "tier": 1,
+      "var": "x",
+      "eq": "-3x - 15 = -24",
+      "exp": 3,
+      "pred": 3,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(-3x - 15 = -24\\), follow these steps:\nStep 1: Add 15 to both sides of the equation.\n-3x - 15 + 15 = -24 + 15\n-3x = -9.\nStep 2: Divide both sides by -3.\n-3x / (-3) = -9 / (-3).\n"
+    },
+    {
+      "idx": 2,
+      "tier": 1,
+      "var": "x",
+      "eq": "-3x + 10 = -2",
+      "exp": 4,
+      "pred": 4,
+      "ok": true,
+      "out_excerpt": "To solve the equation -3x + 10 = -2 for x, follow these steps:\nStep 1: Move all terms with x to one side of the equation and constant terms to the other side.\n-3x = -2 - 10.\nStep 2: Simplify the right"
+    },
+    {
+      "idx": 3,
+      "tier": 1,
+      "var": "x",
+      "eq": "-5x + 4 = -16",
+      "exp": 4,
+      "pred": 4,
+      "ok": true,
+      "out_excerpt": "To solve the equation -5x + 4 = -16 for x, follow these steps:\nStep 1: Move the constant to the other side of the equation.\n-5x = -16 - 4.\nThis simplifies to -5x = -20.\nStep 2: Divide both sides by -5"
+    },
+    {
+      "idx": 4,
+      "tier": 1,
+      "var": "x",
+      "eq": "-4x + 1 = 37",
+      "exp": -9,
+      "pred": -9,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(-4x + 1 = 37\\), follow these steps:\nStep 1: Subtract 1 from both sides.\n-4x = 36.\nStep 2: Divide both sides by -4.\n-x = 9.\nStep 3: Multiply both sides by -1 to get rid of the n"
+    },
+    {
+      "idx": 5,
+      "tier": 1,
+      "var": "x",
+      "eq": "-4x + 10 = -46",
+      "exp": 14,
+      "pred": 14,
+      "ok": true,
+      "out_excerpt": "To solve the equation -4x + 10 = -46 for x, follow these steps:\nStep 1: Move all terms with x to one side of the equation and constant terms to the other side.\n-4x = -46 - 10.\nStep 2: Simplify the rig"
+    },
+    {
+      "idx": 6,
+      "tier": 1,
+      "var": "x",
+      "eq": "-7x - 18 = 17",
+      "exp": -5,
+      "pred": -5,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(-7x - 18 = 17\\), follow these steps:\nStep 1: Add 18 to both sides of the equation.\n-7x - 18 + 18 = 17 + 18\n-7x = 35\nStep 2: Divide both sides by -7.\n-7x / (-7) = 35 / (-7)\nx = "
+    },
+    {
+      "idx": 7,
+      "tier": 1,
+      "var": "x",
+      "eq": "-6x - 6 = -12",
+      "exp": 1,
+      "pred": 1,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(-6x - 6 = -12\\), follow these steps:\n\nStep 1: Add 6 to both sides of the equation.\n-6x - 6 + 6 = -12 + 6\n-6x = -6\n\nStep 2: Divide both sides by -6.\n-6x / (-6) = -6 / (-6)\nx = 1"
+    },
+    {
+      "idx": 8,
+      "tier": 1,
+      "var": "x",
+      "eq": "-4x - 13 = -41",
+      "exp": 7,
+      "pred": 7,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(-4x - 13 = -41\\), we will follow these steps:\n\n1. **Isolate the term with \\(x\\):**\n   We need to move the constant term (-13) to the right side of the equation.\n   \\[\n   -4x - "
+    },
+    {
+      "idx": 9,
+      "tier": 1,
+      "var": "x",
+      "eq": "-4x + 10 = -34",
+      "exp": 11,
+      "pred": 11,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(-4x + 10 = -34\\), follow these steps:\nStep 1: Move all terms with 'x' to one side of the equation and constant terms to the other side.\n-4x = -34 - 10.\nStep 2: Simplify the rig"
+    },
+    {
+      "idx": 10,
+      "tier": 1,
+      "var": "x",
+      "eq": "4x - 3 = 53",
+      "exp": 14,
+      "pred": 14,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(4x - 3 = 53\\), follow these steps:\n1. Add 3 to both sides of the equation to isolate the term with x on one side.\n   \\[4x - 3 + 3 = 53 + 3\\]\n   Simplifying this gives us:\n   \\["
+    },
+    {
+      "idx": 11,
+      "tier": 1,
+      "var": "x",
+      "eq": "-6x - 16 = -82",
+      "exp": 11,
+      "pred": 19,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(-6x - 16 = -82\\), follow these steps:\nStep 1: Add 16 to both sides of the equation.\n-6x + (-16) + (-16) = -82 + (-16)\n-6x = -98\nStep 2: Divide both sides by -6.\n-6x / (-6) = -9"
+    },
+    {
+      "idx": 12,
+      "tier": 1,
+      "var": "x",
+      "eq": "-9x + 16 = -56",
+      "exp": 8,
+      "pred": 8,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(-9x + 16 = -56\\), follow these steps:\nStep 1: Move all terms with 'x' to one side of the equation and constant terms to the other side.\n-9x = -56 - 16.\nStep 2: Simplify the rig"
+    },
+    {
+      "idx": 13,
+      "tier": 1,
+      "var": "x",
+      "eq": "-9x - 18 = -126",
+      "exp": 12,
+      "pred": 12,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(-9x - 18 = -126\\), we will follow these steps:\n\n1. **Isolate the term with \\(x\\):**\n   We start by moving the constant term (-18) to the other side of the equation.\n   \\[\n   -9"
+    },
+    {
+      "idx": 14,
+      "tier": 1,
+      "var": "x",
+      "eq": "-6x + 16 = 88",
+      "exp": -12,
+      "pred": -12,
+      "ok": true,
+      "out_excerpt": "To solve the equation -6x + 16 = 88 for x, follow these steps:\nStep 1: Move all terms with x to one side of the equation and constant terms to the other side.\n-6x = 88 - 16.\nStep 2: Simplify the right"
+    },
+    {
+      "idx": 15,
+      "tier": 1,
+      "var": "x",
+      "eq": "-7x + 15 = 78",
+      "exp": -9,
+      "pred": -9,
+      "ok": true,
+      "out_excerpt": "To solve the equation -7x + 15 = 78 for x, follow these steps:\nStep 1: Move all terms with x to one side of the equation and constant terms to the other side.\n-7x = 78 - 15.\nStep 2: Simplify the right"
+    },
+    {
+      "idx": 16,
+      "tier": 2,
+      "var": "x",
+      "eq": "9x - 4 = 2x + 38",
+      "exp": 6,
+      "pred": 7,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(9x - 4 = 2x + 38\\), we need to isolate \\(x\\) on one side of the equation. Here's how you can do it step-by-step:\n\n1. **Move all terms with \\(x\\) to the left side and constants "
+    },
+    {
+      "idx": 17,
+      "tier": 2,
+      "var": "x",
+      "eq": "5x + 8 = 7x + 4",
+      "exp": 2,
+      "pred": 2,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(5x + 8 = 7x + 4\\), we need to isolate the variable \\(x\\) on one side of the equation. Here's how we can do it step-by-step:\n\n1. **Move all terms involving \\(x\\) to one side and"
+    },
+    {
+      "idx": 18,
+      "tier": 2,
+      "var": "x",
+      "eq": "2x - 16 = -4x + 32",
+      "exp": 8,
+      "pred": 6,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(2x - 16 = -4x + 32\\), we will follow these steps:\n\n1. Move all terms involving 'x' to one side of the equation and constant terms to the other side.\n2. Combine like terms on ea"
+    },
+    {
+      "idx": 19,
+      "tier": 2,
+      "var": "x",
+      "eq": "2x + 14 = -5x - 21",
+      "exp": -5,
+      "pred": -5,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(2x + 14 = -5x - 21\\), we will follow these steps:\n\n1. Move all terms involving 'x' to one side of the equation and constant terms to the other side.\n2. Combine like terms on ea"
+    },
+    {
+      "idx": 20,
+      "tier": 2,
+      "var": "x",
+      "eq": "6x + 15 = -3x + 69",
+      "exp": 6,
+      "pred": 6,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(6x + 15 = -3x + 69\\), we will follow these steps:\n\n1. Move all terms involving 'x' to one side of the equation and constant terms to the other side.\n2. Combine like terms on ea"
+    },
+    {
+      "idx": 21,
+      "tier": 2,
+      "var": "x",
+      "eq": "9x - 13 = -4x + 52",
+      "exp": 5,
+      "pred": 5,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(9x - 13 = -4x + 52\\), we will follow these steps:\n\n1. Move all terms involving 'x' to one side of the equation and constant terms to the other side.\n2. Combine like terms on ea"
+    },
+    {
+      "idx": 22,
+      "tier": 2,
+      "var": "x",
+      "eq": "2x - 18 = 4x + 0",
+      "exp": -9,
+      "pred": -9,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(2x - 18 = 4x + 0\\), we need to isolate \\(x\\) on one side of the equation. Let's go through the steps:\n\n1. Start with the original equation:\n   \\[\n   2x - 18 = 4x + 0\n   \\]\n2. S"
+    },
+    {
+      "idx": 23,
+      "tier": 2,
+      "var": "x",
+      "eq": "9x - 9 = 2x + 19",
+      "exp": 4,
+      "pred": 4,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(9x - 9 = 2x + 19\\), we will follow these steps:\n\n1. Move all terms involving \\(x\\) to one side of the equation and constant terms to the other side.\n2. Combine like terms on ea"
+    },
+    {
+      "idx": 24,
+      "tier": 2,
+      "var": "x",
+      "eq": "8x + 10 = 5x - 14",
+      "exp": -8,
+      "pred": 3,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(8x + 10 = 5x - 14\\), we will follow these steps:\n\n1. **Move all terms involving 'x' to one side of the equation and constant terms to the other side**:\n   \\[\n   8x + 10 = 5x - "
+    },
+    {
+      "idx": 25,
+      "tier": 2,
+      "var": "x",
+      "eq": "3x - 18 = -2x - 8",
+      "exp": 2,
+      "pred": 2,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(3x - 18 = -2x - 8\\), we will follow these steps:\n\n1. **Move all terms involving 'x' to one side of the equation and constant terms to the other side.** This can be done by addi"
+    },
+    {
+      "idx": 26,
+      "tier": 2,
+      "var": "x",
+      "eq": "3x - 7 = 7x - 19",
+      "exp": 3,
+      "pred": 3,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(3x - 7 = 7x - 19\\), we will follow these steps:\n\n1. **Move all terms involving 'x' to one side of the equation and constant terms to the other side.** This can be done by subtr"
+    },
+    {
+      "idx": 27,
+      "tier": 2,
+      "var": "x",
+      "eq": "5x + 2 = -5x + 22",
+      "exp": 2,
+      "pred": 2,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(5x + 2 = -5x + 22\\), we will follow these steps:\n\n1. **Move all terms involving 'x' to one side of the equation and constant terms to the other side.** This can be done by addi"
+    },
+    {
+      "idx": 28,
+      "tier": 2,
+      "var": "x",
+      "eq": "6x - 5 = 7x + 1",
+      "exp": -6,
+      "pred": -6,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(6x - 5 = 7x + 1\\), we need to isolate \\(x\\) on one side of the equation. Here's how we can do it step-by-step:\n\n1. **Move all terms involving \\(x\\) to one side and constant ter"
+    },
+    {
+      "idx": 29,
+      "tier": 2,
+      "var": "x",
+      "eq": "4x - 4 = -3x + 38",
+      "exp": 6,
+      "pred": 6,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(4x - 4 = -3x + 38\\), we will follow these steps:\n\n1. Move all terms involving 'x' to one side of the equation and constant terms to the other side.\n2. Combine like terms on eac"
+    },
+    {
+      "idx": 30,
+      "tier": 2,
+      "var": "x",
+      "eq": "8x - 13 = 1x - 41",
+      "exp": -4,
+      "pred": 7,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(8x - 13 = 1x - 41\\), we will follow these steps:\n\n1. **Move all terms involving 'x' to one side of the equation and constant terms to the other side.** This can be done by subt"
+    },
+    {
+      "idx": 31,
+      "tier": 3,
+      "var": "x",
+      "eq": "2(1x + 8) = 12",
+      "exp": -2,
+      "pred": -2,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(2(1x + 8) = 12\\), we will follow these steps:\n\n1. Distribute the 2 on the left-hand side of the equation:\n   \\[\n   2 \\cdot 1x + 2 \\cdot 8 = 12\n   \\]\n   This simplifies to:\n   \\"
+    },
+    {
+      "idx": 32,
+      "tier": 3,
+      "var": "x",
+      "eq": "4(2x - 1) = 92",
+      "exp": 12,
+      "pred": 12,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(4(2x - 1) = 92\\), we will follow these steps:\n\n1. Distribute the 4 on the left side of the equation:\n   \\[\n   4 \\cdot 2x + 4 \\cdot (-1) = 92\n   \\]\n   This simplifies to:\n   \\[\n"
+    },
+    {
+      "idx": 33,
+      "tier": 3,
+      "var": "x",
+      "eq": "5(1x - 6) = -35",
+      "exp": -1,
+      "pred": -1,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(5(1x - 6) = -35\\), we will follow these steps:\n\n1. Distribute the 5 on the left side of the equation:\n   \\[\n   5 \\cdot 1x + 5 \\cdot (-6) = -35\n   \\]\n   This simplifies to:\n   \\"
+    },
+    {
+      "idx": 34,
+      "tier": 3,
+      "var": "x",
+      "eq": "4(2x + 6) = 56",
+      "exp": 4,
+      "pred": 8,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(4(2x + 6) = 56\\), we will follow these steps:\n\n1. Distribute the 4 on the left-hand side of the equation.\n2. Simplify the resulting expression.\n3. Isolate the variable \\(x\\) by"
+    },
+    {
+      "idx": 35,
+      "tier": 3,
+      "var": "x",
+      "eq": "2(-2x + 1) = 10",
+      "exp": -2,
+      "pred": -4,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(2(-2x + 1) = 10\\), we will follow these steps:\n\n1. Distribute the 2 on the left-hand side of the equation.\n2. Simplify the resulting expression.\n3. Isolate the variable term to"
+    },
+    {
+      "idx": 36,
+      "tier": 3,
+      "var": "x",
+      "eq": "-5(2x - 6) = 100",
+      "exp": -7,
+      "pred": -1,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(-5(2x - 6) = 100\\), we will follow these steps:\n\n1. Distribute the \\(-5\\) through the parentheses.\n2. Simplify the resulting equation.\n3. Isolate \\(x\\) on one side of the equat"
+    },
+    {
+      "idx": 37,
+      "tier": 3,
+      "var": "x",
+      "eq": "-6(-3x - 4) = 96",
+      "exp": 4,
+      "pred": 72,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(-6(-3x - 4) = 96\\), we will follow these steps:\n\n1. Distribute the \\(-6\\) on the left side of the equation.\n2. Simplify the resulting expression.\n3. Isolate \\(x\\) to find its v"
+    },
+    {
+      "idx": 38,
+      "tier": 3,
+      "var": "x",
+      "eq": "5(4x - 1) = -65",
+      "exp": -3,
+      "pred": -3,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(5(4x - 1) = -65\\), we will follow these steps:\n\n1. Distribute the 5 on the left-hand side of the equation.\n2. Isolate the term with the variable (which is already on the right)"
+    },
+    {
+      "idx": 39,
+      "tier": 3,
+      "var": "x",
+      "eq": "-3(2x - 2) = 30",
+      "exp": -4,
+      "pred": -4,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(-3(2x - 2) = 30\\), we will follow these steps:\n\n1. Distribute the \\(-3\\) on the left side of the equation.\n2. Simplify the resulting equation.\n3. Isolate \\(x\\) to find its valu"
+    },
+    {
+      "idx": 40,
+      "tier": 3,
+      "var": "x",
+      "eq": "6(-2x + 4) = -72",
+      "exp": 8,
+      "pred": 8,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(6(-2x + 4) = -72\\), we will follow these steps:\n\n1. Distribute the 6 on the left-hand side of the equation.\n2. Simplify the resulting expression.\n3. Isolate the variable term t"
+    },
+    {
+      "idx": 41,
+      "tier": 4,
+      "var": "x",
+      "eq": "5(2x - 3) + 12 = -1x + 107",
+      "exp": 10,
+      "pred": 1,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(5(2x - 3) + 12 = -1x + 107\\), we will follow these steps:\n\n1. Distribute the 5 on the left side of the equation.\n2. Combine like terms.\n3. Isolate the variable term on one side"
+    },
+    {
+      "idx": 42,
+      "tier": 4,
+      "var": "x",
+      "eq": "-2(4x - 5) - 10 = 1x + 54",
+      "exp": -6,
+      "pred": -6,
+      "ok": true,
+      "out_excerpt": "To solve the equation \\(-2(4x - 5) - 10 = 1x + 54\\), we will follow these steps:\n\n1. Distribute the -2 on the left side of the equation.\n2. Combine like terms.\n3. Isolate the variable \\(x\\) on one sid"
+    },
+    {
+      "idx": 43,
+      "tier": 4,
+      "var": "x",
+      "eq": "-3(1x - 6) - 7 = 2x + 1",
+      "exp": 2,
+      "pred": -10,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(-3(1x - 6) - 7 = 2x + 1\\), we will follow these steps:\n\n1. Distribute the -3 on the left side of the equation.\n2. Combine like terms.\n3. Isolate the variable \\(x\\) on one side "
+    },
+    {
+      "idx": 44,
+      "tier": 4,
+      "var": "x",
+      "eq": "-2(1x - 4) + 6 = -4x + 28",
+      "exp": 7,
+      "pred": 2,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(-2(1x - 4) + 6 = -4x + 28\\), we will follow these steps:\n\n1. Distribute the -2 on the left side of the equation.\n2. Combine like terms.\n3. Isolate the variable \\(x\\) on one sid"
+    },
+    {
+      "idx": 45,
+      "tier": 4,
+      "var": "x",
+      "eq": "-5(4x + 1) + 6 = -1x - 170",
+      "exp": 9,
+      "pred": -169,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(-5(4x + 1) + 6 = -1x - 170\\), we will follow these steps:\n\n1. Distribute the -5 on the left side of the equation.\n2. Combine like terms.\n3. Isolate the variable \\(x\\) on one si"
+    },
+    {
+      "idx": 46,
+      "tier": 4,
+      "var": "x",
+      "eq": "-3(2x - 3) + 1 = 3x + 55",
+      "exp": -5,
+      "pred": 45,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(-3(2x - 3) + 1 = 3x + 55\\), we will follow these steps:\n\n1. Distribute the -3 on the left side of the equation.\n2. Combine like terms.\n3. Isolate the variable \\(x\\) on one side"
+    },
+    {
+      "idx": 47,
+      "tier": 4,
+      "var": "x",
+      "eq": "5(1x + 6) + 0 = -1x + 54",
+      "exp": 4,
+      "pred": 54,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(5(1x + 6) + 0 = -1x + 54\\), we will follow these steps:\n\n1. Distribute the 5 on the left side of the equation.\n2. Combine like terms.\n3. Isolate the variable term on one side o"
+    },
+    {
+      "idx": 48,
+      "tier": 4,
+      "var": "alpha",
+      "eq": "-4(1alpha - 3) - 1 = 1alpha - 39",
+      "exp": 10,
+      "pred": 39,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(-4(1\\alpha - 3) - 1 = 1\\alpha - 39\\), we will follow these steps:\n\n1. Distribute the -4 on the left side of the equation.\n2. Combine like terms.\n3. Isolate the variable term on"
+    },
+    {
+      "idx": 49,
+      "tier": 4,
+      "var": "alpha",
+      "eq": "3(4alpha + 5) - 8 = 4alpha + 63",
+      "exp": 7,
+      "pred": 56,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(3(4\\alpha + 5) - 8 = 4\\alpha + 63\\) for \\(\\alpha\\), we will follow these steps:\n\n1. Distribute the 3 on the left side of the equation.\n2. Combine like terms.\n3. Isolate \\(\\alph"
+    },
+    {
+      "idx": 50,
+      "tier": 4,
+      "var": "beta",
+      "eq": "4(4beta + 1) + 12 = 1beta + 121",
+      "exp": 7,
+      "pred": 10,
+      "ok": false,
+      "out_excerpt": "To solve the equation \\(4(4\\beta + 1) + 12 = 1\\beta + 121\\) for \\(\\beta\\), we will follow these steps:\n\n1. Distribute the 4 on the left side of the equation.\n2. Combine like terms.\n3. Isolate \\(\\beta\\"
+    }
+  ]
+}

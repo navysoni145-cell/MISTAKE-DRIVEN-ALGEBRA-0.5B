@@ -1,0 +1,507 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "trainable_lora_params": 135168,
+  "total_runtime_seconds": 344.9,
+  "model1_train": {
+    "num_questions": 100,
+    "time_seconds": 78.7,
+    "losses": [
+      0.9122,
+      0.762,
+      0.599,
+      0.6219,
+      0.7711,
+      0.569,
+      0.5176,
+      0.674,
+      0.6908,
+      0.645
+    ]
+  },
+  "model2_train": {
+    "num_method_lessons": 3,
+    "method_losses": [
+      1.5573,
+      1.539
+    ],
+    "num_trials": 20,
+    "trial_correct": 8,
+    "time_seconds": 171.9,
+    "trials": [
+      {
+        "trial": 1,
+        "tier": 1,
+        "equation": "6x + 10 = 82",
+        "expected": 12,
+        "predicted": 12,
+        "correct": true,
+        "had_reminder": false,
+        "feedback": "Correct! Keep using the same careful step-by-step method.",
+        "loss": 1.0814,
+        "attempt_excerpt": "First, subtract 10 from both sides:\n\\[ 6x + 10 - 10 = 82 - 10 \\]\n\\[ 6x = 72 \\]\n\nNext, divide both sides by 6:\n\\[ \\frac{6x}{6} = \\frac{72}{6} \\]\n\\[ x = 12 \\]\n\nSo, the answer is \\( 12 \\)."
+      },
+      {
+        "trial": 2,
+        "tier": 1,
+        "equation": "-3x - 8 = -11",
+        "expected": 1,
+        "predicted": -3,
+        "correct": false,
+        "had_reminder": false,
+        "feedback": "Arithmetic/algebra error! You answered x = -3, but the correct answer is x = 1. Rule reminder: Always reverse addition/subtraction first, then divide by the coefficient of x.",
+        "loss": 1.0383,
+        "attempt_excerpt": "To solve for \\( x \\) in the equation \\(-3x - 8 = -11\\):\n\n1. Add 8 to both sides:\n   \\[\n   -3x - 8 + 8 = -11 + 8\n   \\]\n   Simplifies to:\n   \\[\n   -3x = -3\n   \\]\n\n2. Divide both sides by -3:\n   \\[\n   \\frac{-3x}{-3} = \\frac"
+      },
+      {
+        "trial": 3,
+        "tier": 1,
+        "equation": "6x - 17 = 37",
+        "expected": 9,
+        "predicted": 6,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Arithmetic/algebra error! You answered x = 6, but the correct answer is x = 9. Rule reminder: Always reverse addition/subtraction first, then divide by the coefficient of x.",
+        "loss": 1.0114,
+        "attempt_excerpt": "To solve the equation \\(6x - 17 = 37\\):\n\n1. Add 17 to both sides:\n   \\[\n   6x - 17 + 17 = 37 + 17\n   \\]\n   Simplifying this gives:\n   \\[\n   6x = 54\n   \\]\n\n2. Divide both sides by 6:\n   \\[\n   \\frac{6x}{6} = \\frac{54}{6}\n "
+      },
+      {
+        "trial": 4,
+        "tier": 1,
+        "equation": "8x + 8 = 16",
+        "expected": 1,
+        "predicted": 8,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Arithmetic/algebra error! You answered x = 8, but the correct answer is x = 1. Rule reminder: Always reverse addition/subtraction first, then divide by the coefficient of x.",
+        "loss": 0.9267,
+        "attempt_excerpt": "To solve for \\( x \\) in the equation \\( 8x + 8 = 16 \\):\n\n1. Subtract 8 from both sides:\n   \\[\n   8x + 8 - 8 = 16 - 8\n   \\]\n   Simplifying this gives:\n   \\[\n   8x = 8\n   \\]\n\n2. Divide both sides by 8:\n   \\[\n   \\frac{8x}{8"
+      },
+      {
+        "trial": 5,
+        "tier": 1,
+        "equation": "4x - 8 = -52",
+        "expected": -11,
+        "predicted": -11,
+        "correct": true,
+        "had_reminder": true,
+        "feedback": "Correct! Keep using the same careful step-by-step method.",
+        "loss": 0.9116,
+        "attempt_excerpt": "To solve the equation \\(4x - 8 = -52\\):\n\n1. Add 8 to both sides:\n   \\[\n   4x - 8 + 8 = -52 + 8 \\\\\n   4x = -44\n   \\]\n\n2. Divide both sides by 4:\n   \\[\n   \\frac{4x}{4} = \\frac{-44}{4} \\\\\n   x = -11\n   \\]\n\nSo, the solution "
+      },
+      {
+        "trial": 6,
+        "tier": 2,
+        "equation": "9x + 15 = 6x + 6",
+        "expected": -3,
+        "predicted": -3,
+        "correct": true,
+        "had_reminder": false,
+        "feedback": "Correct! Keep using the same careful step-by-step method.",
+        "loss": 1.1586,
+        "attempt_excerpt": "First, move all terms with x to one side and constants to the other:\n\\[ 9x - 6x = 6 - 15 \\]\nThis simplifies to:\n\\[ 3x = -9 \\]\nNow divide both sides by 3:\n\\[ x = -3 \\]"
+      },
+      {
+        "trial": 7,
+        "tier": 2,
+        "equation": "8x + 12 = 1x - 16",
+        "expected": -4,
+        "predicted": -4,
+        "correct": true,
+        "had_reminder": false,
+        "feedback": "Correct! Keep using the same careful step-by-step method.",
+        "loss": 1.0182,
+        "attempt_excerpt": "First, move all terms with x to one side and constants to the other:\n\\[ 8x - 1x = -16 - 12 \\]\nThis simplifies to:\n\\[ 7x = -28 \\]\nNow divide both sides by 7:\n\\[ x = \\frac{-28}{7} \\]\nSo,\n\\[ x = -4 \\]"
+      },
+      {
+        "trial": 8,
+        "tier": 2,
+        "equation": "8x - 16 = 3x - 46",
+        "expected": -6,
+        "predicted": -6,
+        "correct": true,
+        "had_reminder": false,
+        "feedback": "Correct! Keep using the same careful step-by-step method.",
+        "loss": 0.9696,
+        "attempt_excerpt": "First, move all terms with x to one side and constants to the other:\n\\[ 8x - 3x = -46 + 16 \\]\nThis simplifies to:\n\\[ 5x = -30 \\]\nNow divide both sides by 5:\n\\[ x = \\frac{-30}{5} \\]\nSo,\n\\[ x = -6 \\]"
+      },
+      {
+        "trial": 9,
+        "tier": 2,
+        "equation": "5x + 10 = -1x + 46",
+        "expected": 6,
+        "predicted": 6,
+        "correct": true,
+        "had_reminder": false,
+        "feedback": "Correct! Keep using the same careful step-by-step method.",
+        "loss": 1.0013,
+        "attempt_excerpt": "First, move all terms with x to one side and constants to the other:\n\\[ 5x + 10 = -1x + 46 \\]\nAdd \\( 1x \\) to both sides:\n\\[ 5x + 10 + 1x = 46 \\]\nCombine like terms on the left side:\n\\[ 6x + 10 = 46 \\]\nSubtract 10 from b"
+      },
+      {
+        "trial": 10,
+        "tier": 2,
+        "equation": "9x - 16 = -1x + 34",
+        "expected": 5,
+        "predicted": 5,
+        "correct": true,
+        "had_reminder": false,
+        "feedback": "Correct! Keep using the same careful step-by-step method.",
+        "loss": 0.9227,
+        "attempt_excerpt": "First, move all terms with x to one side and constants to the other:\n\\[ 9x + 1x = 34 + 16 \\]\nCombine like terms on each side:\n\\[ 10x = 50 \\]\nNow divide both sides by 10:\n\\[ x = \\frac{50}{10} \\]\nSo,\n\\[ x = 5 \\]"
+      },
+      {
+        "trial": 11,
+        "tier": 3,
+        "equation": "-5(-4x + 5) = -105",
+        "expected": -4,
+        "predicted": -4,
+        "correct": true,
+        "had_reminder": false,
+        "feedback": "Correct! Keep using the same careful step-by-step method.",
+        "loss": 0.9216,
+        "attempt_excerpt": "First, distribute the -5:\n\\[ -5 \\cdot (-4x) + (-5) \\cdot 5 = -105 \\]\n\\[ 20x - 25 = -105 \\]\nNext, add 25 to both sides:\n\\[ 20x = -80 \\]\nFinally, divide by 20:\n\\[ x = -4 \\]\nANSWER: -4"
+      },
+      {
+        "trial": 12,
+        "tier": 3,
+        "equation": "-6(-2x - 2) = 0",
+        "expected": -1,
+        "predicted": 1,
+        "correct": false,
+        "had_reminder": false,
+        "feedback": "Sign error! You got x = 1, which has the opposite sign of the true answer x = -1. Double-check negative signs when distributing or moving terms across '='.",
+        "loss": 0.9788,
+        "attempt_excerpt": "ANSWER: 1"
+      },
+      {
+        "trial": 13,
+        "tier": 3,
+        "equation": "-5(2x - 4) = 50",
+        "expected": -3,
+        "predicted": 20,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Arithmetic/algebra error! You answered x = 20, but the correct answer is x = -3. Rule reminder: Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses.",
+        "loss": 0.8535,
+        "attempt_excerpt": "To solve the equation \\(-5(2x - 4) = 50\\):\n\n1. Distribute the \\(-5\\) to both terms inside the parentheses:\n   \\[\n   -5 \\cdot 2x + (-5) \\cdot (-4) = 50\n   \\]\n   This simplifies to:\n   \\[\n   -10x + 20 = 50\n   \\]\n\n2. Subtra"
+      },
+      {
+        "trial": 14,
+        "tier": 3,
+        "equation": "-3(3x - 1) = 21",
+        "expected": -2,
+        "predicted": -5,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Arithmetic/algebra error! You answered x = -5, but the correct answer is x = -2. Rule reminder: Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses.",
+        "loss": 0.9042,
+        "attempt_excerpt": "ANSWER: -5"
+      },
+      {
+        "trial": 15,
+        "tier": 3,
+        "equation": "2(-1x + 2) = 4",
+        "expected": 0,
+        "predicted": -3,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Arithmetic/algebra error! You answered x = -3, but the correct answer is x = 0. Rule reminder: Distribute the outside factor (including its negative sign!) to EVERY term inside the parentheses.",
+        "loss": 0.9573,
+        "attempt_excerpt": "ANSWER: -3"
+      },
+      {
+        "trial": 16,
+        "tier": 4,
+        "equation": "3(4x + 6) - 5 = 1x + 24",
+        "expected": 1,
+        "predicted": 0,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Arithmetic/algebra error! You answered x = 0, but the correct answer is x = 1. Rule reminder: Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide.",
+        "loss": 0.8142,
+        "attempt_excerpt": "ANSWER: 0"
+      },
+      {
+        "trial": 17,
+        "tier": 4,
+        "equation": "-2(4x - 1) + 4 = 5x + 97",
+        "expected": -7,
+        "predicted": 3,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Arithmetic/algebra error! You answered x = 3, but the correct answer is x = -7. Rule reminder: Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide.",
+        "loss": 0.9044,
+        "attempt_excerpt": "ANSWER: 3"
+      },
+      {
+        "trial": 18,
+        "tier": 4,
+        "equation": "3(4x - 5) - 5 = 4x + 4",
+        "expected": 3,
+        "predicted": -10,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Arithmetic/algebra error! You answered x = -10, but the correct answer is x = 3. Rule reminder: Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide.",
+        "loss": 0.7432,
+        "attempt_excerpt": "ANSWER: -10"
+      },
+      {
+        "trial": 19,
+        "tier": 4,
+        "equation": "3(1x - 4) + 6 = 1x + 0",
+        "expected": 3,
+        "predicted": 5,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Arithmetic/algebra error! You answered x = 5, but the correct answer is x = 3. Rule reminder: Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide.",
+        "loss": 0.7714,
+        "attempt_excerpt": "ANSWER: 5"
+      },
+      {
+        "trial": 20,
+        "tier": 4,
+        "equation": "-4(4x + 3) - 2 = -4x + 82",
+        "expected": -8,
+        "predicted": -10,
+        "correct": false,
+        "had_reminder": true,
+        "feedback": "Arithmetic/algebra error! You answered x = -10, but the correct answer is x = -8. Rule reminder: Distribute first, combine like terms on each side, move x terms together, watch negative signs, then divide.",
+        "loss": 0.7846,
+        "attempt_excerpt": "ANSWER: -10"
+      }
+    ]
+  },
+  "evaluation": {
+    "baseline": {
+      "label": "Baseline",
+      "correct": 4,
+      "total": 5,
+      "accuracy": 0.8,
+      "items": [
+        {
+          "index": 1,
+          "tier": 1,
+          "equation": "7x - 19 = 30",
+          "expected": 7,
+          "predicted": 7,
+          "correct": true,
+          "seconds": 10.93,
+          "raw_output": "To solve for \\( x \\) in the equation \\( 7x - 19 = 30 \\):\n\n1. Add 19 to both sides of the equation:\n   \\[\n   7x - 19 + 19 = 30 + 19\n   \\]\n   Simplifying this, we get:\n   \\[\n   7x = 49\n   \\]\n\n2. Divide both sides by 7:\n   \\[\n   \\frac{7x}{7} = \\frac{49}{7}\n   \\]"
+        },
+        {
+          "index": 2,
+          "tier": 2,
+          "equation": "9x - 14 = 4x + 21",
+          "expected": 7,
+          "predicted": 7,
+          "correct": true,
+          "seconds": 8.89,
+          "raw_output": "First, move all terms with x to one side and constant terms to the other:\n\\[ 9x - 4x = 21 + 14 \\]\n\nCombine like terms on each side:\n\\[ 5x = 35 \\]\n\nDivide both sides by 5 to solve for x:\n\\[ x = \\frac{35}{5} \\]\n\\[ x = 7 \\]\n\nSo, the solution is \\( x = 7 \\)."
+        },
+        {
+          "index": 3,
+          "tier": 3,
+          "equation": "-4(2x - 5) = 36",
+          "expected": -2,
+          "predicted": -2,
+          "correct": true,
+          "seconds": 6.48,
+          "raw_output": "First, distribute the -4:\n\\[\n-8x + 20 = 36\n\\]\nNext, subtract 20 from both sides:\n\\[\n-8x = 16\n\\]\nThen, divide by -8:\n\\[\nx = -2\n\\]\nSo, the answer is -2."
+        },
+        {
+          "index": 4,
+          "tier": 4,
+          "equation": "3(2x - 7) + 4 = 2x + 11",
+          "expected": 7,
+          "predicted": 4,
+          "correct": false,
+          "seconds": 10.91,
+          "raw_output": "First, distribute the 3:\n\\[ 6x - 21 + 4 = 2x + 11 \\]\nCombine like terms on the left side:\n\\[ 6x - 17 = 2x + 11 \\]\nSubtract \\(2x\\) from both sides to get all \\(x\\)-terms on one side:\n\\[ 4x - 17 = 11 \\]\nAdd 17 to both sides to isolate the term with \\(x\\):\n\\[ 4x = 28 \\]\nDivide by 4"
+        },
+        {
+          "index": 5,
+          "tier": 4,
+          "equation": "-2(3x + 4) + 10 = 2x - 14",
+          "expected": 2,
+          "predicted": 2,
+          "correct": true,
+          "seconds": 11.09,
+          "raw_output": "First, distribute the -2:\n\\[\n-6x - 8 + 10 = 2x - 14\n\\]\nCombine like terms on the left side:\n\\[\n-6x + 2 = 2x - 14\n\\]\nAdd \\(6x\\) to both sides:\n\\[\n2 = 8x - 14\n\\]\nAdd 14 to both sides:\n\\[\n16 = 8x\n\\]\nDivide by 8:\n\\[\nx = 2\n\\]\nSo, the solution is \\("
+        }
+      ]
+    },
+    "model1": {
+      "label": "Model 1 (100 Q&A, step prompt)",
+      "correct": 0,
+      "total": 5,
+      "accuracy": 0.0,
+      "items": [
+        {
+          "index": 1,
+          "tier": 1,
+          "equation": "7x - 19 = 30",
+          "expected": 7,
+          "predicted": 8,
+          "correct": false,
+          "seconds": 0.82,
+          "raw_output": "ANSWER: 8"
+        },
+        {
+          "index": 2,
+          "tier": 2,
+          "equation": "9x - 14 = 4x + 21",
+          "expected": 7,
+          "predicted": 15,
+          "correct": false,
+          "seconds": 0.93,
+          "raw_output": "ANSWER: 15"
+        },
+        {
+          "index": 3,
+          "tier": 3,
+          "equation": "-4(2x - 5) = 36",
+          "expected": -2,
+          "predicted": 3,
+          "correct": false,
+          "seconds": 0.83,
+          "raw_output": "ANSWER: 3"
+        },
+        {
+          "index": 4,
+          "tier": 4,
+          "equation": "3(2x - 7) + 4 = 2x + 11",
+          "expected": 7,
+          "predicted": 5,
+          "correct": false,
+          "seconds": 0.85,
+          "raw_output": "ANSWER: 5"
+        },
+        {
+          "index": 5,
+          "tier": 4,
+          "equation": "-2(3x + 4) + 10 = 2x - 14",
+          "expected": 2,
+          "predicted": -5,
+          "correct": false,
+          "seconds": 0.86,
+          "raw_output": "ANSWER: -5"
+        }
+      ]
+    },
+    "model1_direct": {
+      "label": "Model 1 (100 Q&A, direct prompt)",
+      "correct": 1,
+      "total": 5,
+      "accuracy": 0.2,
+      "items": [
+        {
+          "index": 1,
+          "tier": 1,
+          "equation": "7x - 19 = 30",
+          "expected": 7,
+          "predicted": 8,
+          "correct": false,
+          "seconds": 1.08,
+          "raw_output": "ANSWER: ANSWER: 8"
+        },
+        {
+          "index": 2,
+          "tier": 2,
+          "equation": "9x - 14 = 4x + 21",
+          "expected": 7,
+          "predicted": 7,
+          "correct": true,
+          "seconds": 1.09,
+          "raw_output": "ANSWER: ANSWER: 7"
+        },
+        {
+          "index": 3,
+          "tier": 3,
+          "equation": "-4(2x - 5) = 36",
+          "expected": -2,
+          "predicted": -10,
+          "correct": false,
+          "seconds": 0.89,
+          "raw_output": "ANSWER: -10"
+        },
+        {
+          "index": 4,
+          "tier": 4,
+          "equation": "3(2x - 7) + 4 = 2x + 11",
+          "expected": 7,
+          "predicted": 5,
+          "correct": false,
+          "seconds": 0.82,
+          "raw_output": "ANSWER: 5"
+        },
+        {
+          "index": 5,
+          "tier": 4,
+          "equation": "-2(3x + 4) + 10 = 2x - 14",
+          "expected": 2,
+          "predicted": -5,
+          "correct": false,
+          "seconds": 0.86,
+          "raw_output": "ANSWER: -5"
+        }
+      ]
+    },
+    "model2": {
+      "label": "Model 2 (Method + 20 T&E)",
+      "correct": 2,
+      "total": 5,
+      "accuracy": 0.4,
+      "items": [
+        {
+          "index": 1,
+          "tier": 1,
+          "equation": "7x - 19 = 30",
+          "expected": 7,
+          "predicted": 7,
+          "correct": true,
+          "seconds": 4.1,
+          "raw_output": "Step 1: Add 19 to both sides.\n7x = 49.\nStep 2: Divide by 7 on both sides.\nx = 7.\nANSWER: 7"
+        },
+        {
+          "index": 2,
+          "tier": 2,
+          "equation": "9x - 14 = 4x + 21",
+          "expected": 7,
+          "predicted": 7,
+          "correct": true,
+          "seconds": 7.0,
+          "raw_output": "Step 1: Move all terms with x to one side and constants to the other.\n9x - 4x = 21 + 14.\nStep 2: Simplify both sides.\n5x = 35.\nStep 3: Divide by 5 on both sides.\nx = 7.\nANSWER: 7"
+        },
+        {
+          "index": 3,
+          "tier": 3,
+          "equation": "-4(2x - 5) = 36",
+          "expected": -2,
+          "predicted": 3,
+          "correct": false,
+          "seconds": 0.82,
+          "raw_output": "ANSWER: 3"
+        },
+        {
+          "index": 4,
+          "tier": 4,
+          "equation": "3(2x - 7) + 4 = 2x + 11",
+          "expected": 7,
+          "predicted": 2,
+          "correct": false,
+          "seconds": 11.5,
+          "raw_output": "Step 1: Distribute the 3 to both terms inside parentheses.\n3*(2x) - 3*7 + 4 = 2x + 11\n6x - 21 + 4 = 2x + 11\nStep 2: Combine like terms on the left side of the equation.\n6x - 17 = 2x + 11\nStep 3: Move all x terms to one side and constant terms to the other side. Subtract 2x from both sides:\n6x - 2x -"
+        },
+        {
+          "index": 5,
+          "tier": 4,
+          "equation": "-2(3x + 4) + 10 = 2x - 14",
+          "expected": 2,
+          "predicted": 5,
+          "correct": false,
+          "seconds": 11.38,
+          "raw_output": "Step 1: Distribute the -2 to both terms inside parentheses.\n-6x - 8 + 10 = 2x - 14.\nStep 2: Combine like terms on the left side of the equation.\n-6x + 2 = 2x - 14.\nStep 3: Move all x terms to one side and constant terms to the other side.\n-6x - 2x = -14 - 2.\nStep 4: Simplify.\n-7x = -16.\nStep 5: Divide by -"
+        }
+      ]
+    }
+  }
+}
